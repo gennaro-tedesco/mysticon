@@ -181,7 +181,7 @@ Esmenet|Esmi|Whore of Sumna	A Ketyai woman from Sumna, Empress of the Three Seas
 Esmenet (Tusk)	A historical figure in The Chronicle of the Tusk, wife of Angeshraël and mother of Oresh.
 Ettwë Cundulkas	A Lord of the Great Ordeal.
 Fanashila	A Kianene woman who serves as one of Esmenet's body-slaves.
-Fanayal ab Kascamandri|Bandit Padirajah	The first-born son of Kascamandri ab Tepherokar and leader of the Coyauri, Kian's famed elite heavy cavalry.
+Fanayal ab Kascamandri|Bandit Padirajah	The first-born son of Kascamandri ab Tepherokar, leader of the Coyauri, Kian's famed elite heavy cavalry, and a sworn foe of the New Empire.
 Fane	A Nansur Ketyai prophet of the Solitary God, founder of Fanimry, and the first of the Cishaurim.
 Fanfarokar	An Indara-Kishauri Ketyai Cishaurim and one of the Nine Incandati, the most powerful Cishaurim.
 Fan’oukarji I	The eldest son of the Prophet Fane and the first Padirajah of Kian, credited with the success of the White Jihad against the Nansur Empire.
@@ -248,7 +248,7 @@ Hapama Mopuraul	An Ordealman and Satrap of Tendant’heras.
 Harapior	Lord Torturer of Ishterebinth under Nin'ciljiras.
 Hargraum Kothwa	The Tydonni Norsirai Earl of Gaethuni during the Holy War.
 Harlikarut urs Oknai	A Scylvendi warrior and eldest living son of Oknai One-Eye.
-Harnilias|Captain Harnilias	The commanding officer of the Scions.
+Harnilias|Harnilas|Captain Harnilias|Captain Harnilas	The commanding officer of the Scions.
 Harus Prophilas	Commander of Asgilioch during the Holy War.
 Hasjinnet ab Skauras	A Kianene warrior and eldest son of Skauras ab Nalajan.
 Hatatian	The infamous author of Exhortations, a work that rejects traditional Inrithi values in favor of unprincipled self-promotion.
@@ -307,7 +307,7 @@ Hûtta-mimot	A witch of the Swayal Sisterhood in the Great Ordeal.
 Iblil’accullil	A Cûnuroi smith who forged the blade Holol during the Cûno-Inchoroi Wars.
 Idrusus Geraus	A Galeoth Norsirai slave of Drusas Achamian, an even-tempered man who makes regular visits to Marrow to trade pelts and secure provisions.
 Iërus Ilimenni	An Ordealman and Mandate Schoolman, known as a childhood prodigy.
-Iëva	A Kûniüric Norsirai woman and wife of Anasûrimbor Nau-Cayûti.
+Iëva|Anasûrimbor Iëva	A Kûniüric Norsirai woman and wife of Anasûrimbor Nau-Cayûti.
 Ikkorl	A Holca Lord of the Great Ordeal.
 Ikurei Anphairas I|Anphairas, Ikurei	A Ketyai emperor of Nansur from 4066 to 4081 and grandfather of Ikurei Xerius III.
 Ikurei Conphas|Lion of Kiyuth	A Ketyai Exalt-General of Nansur, nephew of Emperor Ikurei Xerius III and heir apparent to the Imperial Mantle.
@@ -388,7 +388,7 @@ Maëngi	A Consult skin-spy.
 Maharta	A High-Priestess of the Cult of Yatwer.
 Maithanet	A Shriah of the Thousand Temples, half-brother to Kellhus, and primary instigator of the First Holy War.
 Mallahet	A powerful member of the Cishaurim.
-Malowebi	An Mbimayu Schoolman, Second Negotiant of the Zeümi court, and emissary of the Satakhan.
+Malowebi	An Mbimayu Schoolman, Second Negotiant of the Zeümi court, and the emissary sent by the Satakhan of Zeüm to assess Fanayal and his insurrection.
 Maluti	A Scylvendi Utemot warrior and nephew of Cnaiür urs Skiötha.
 Mamaradda	A Javreh Shield-Captain.
 Mamayma	One of the Chieftain-Kings named in The Chronicle of the Tusk.
@@ -411,7 +411,7 @@ Memgowa	A famed near antique Zeümi sage and philosopher, primarily known in the
 Memplei Larsippas	A physician-priest assigned to the Andiamine Heights.
 Memshressa Kasaumki	A former Conriyan knight and one of the Nascenti.
 Mepmerat	An Imperial mathematician at the court of Anasûrimbor Kellhus.
-Meppa	A Cishaurim.
+Meppa	The last of the Cishaurim.
 Meremnis	The author of The Arcana Implicata.
 Merempompas	The author of Epistemata.
 Merotokas	The author of The Virtue of Sin.
@@ -765,7 +765,7 @@ Valsarta	A witch of the Swayal Sisterhood in the Great Ordeal.
 Varalt Harweel II|Varalt Harweel	A former king of Sakarpus and father of Varalt Sorweel III.
 Varalt Sorweel III|Varalt Sorweel	A king of Sakarpus and only son of Varalt Harweel II.
 Varalt Sorweel III's mother	The unnamed wife of Varalt Harweel II and mother of Varalt Sorweel III.
-Vem-Mithriti	Grandmaster of the Imperial Saik and Vizier-in-Proxy.
+Vem-Mithriti|Vem'Mithriti	Grandmaster of the Imperial Saik and Vizier-in-Proxy.
 Vethenestra	A Chalfantic Oracle of the Cult of Yatwer.
 Vippol the Elder|Vippol	A dispossessed son of Siöl and a Qûya.
 Virimlû	An arcane Siölan smith who forged Imirsiöl, the legendary blade of Oirûnas.
@@ -816,4 +816,4 @@ Zerxei Triamarius II	A Zerxei emperor of Nansur who had the High Round raised in
 Zerxei Triamarius III|Triamarius III	The last Zerxei emperor of Nansur.
 Zikas	The women taken as concubines by Anasûrimbor Kellhus.
 Zioz	A Ciphrang controlled by the Scarlet Spires during the battle for Shimeh.
-Zsoronga ut Nganka’kull	Successor-Prince of Zeüm and a member of the Company of Scions in the Great Ordeal.
+Zsoronga ut Nganka’kull|Zsoronga ut Nganka'kull	Successor-Prince of Zeüm and a member of the Company of Scions in the Great Ordeal.
