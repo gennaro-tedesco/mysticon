@@ -6,8 +6,6 @@ const ABOUT_TEXT = `
     <li>Download the relevant dictionary</li>
     <li>Copy it into the appropriate folder on your target device</li>
   </ul>
-  <h2 class="drawer-section-title">Acknowledgments</h2>
-  <p class="drawer-body">We would like to acknowledge <a class="drawer-link" href="https://www.fandom.com" target="_blank" rel="noopener">www.fandom.com</a>, especially for long series where condensed spoiler free summary have been greatly beneficial.</p>
   <p class="drawer-copyright">&copy; Gennaro Tedesco</p>
 `;
 
@@ -388,10 +386,8 @@ if (grid) {
     const card = document.createElement("button");
     card.type = "button";
     card.className = "card";
-    card.innerHTML = `
-      <span class="card-title">${book.title}</span>
-      <span class="card-arrow" aria-hidden="true"><i data-lucide="chevron-right"></i></span>
-    `;
+    card.setAttribute("aria-label", `Download options for ${book.title}`);
+    card.innerHTML = `<span class="card-title">${book.title}</span>`;
 
     if (canHover) {
       card.addEventListener("mouseenter", () => {
@@ -424,8 +420,6 @@ if (grid) {
     cardEntries.push({ el: card, book });
     grid.appendChild(card);
   });
-
-  if (typeof lucide !== "undefined") lucide.createIcons();
 
   const searchInput = document.getElementById("collection-search");
   const emptyEl = document.getElementById("collections-empty");
