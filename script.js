@@ -26,6 +26,20 @@ if (themeBtn) {
   });
 }
 
+// Illustration fade-in once the artwork is available
+document.querySelectorAll(".hero-logo, .collections-art").forEach((el) => {
+  const img = el.querySelector("img");
+  const reveal = () => el.classList.add("is-visible");
+
+  if (!img || img.complete) {
+    reveal();
+    return;
+  }
+
+  img.addEventListener("load", reveal, { once: true });
+  img.addEventListener("error", reveal, { once: true });
+});
+
 // Drawer (all pages)
 const drawer = document.getElementById("drawer");
 const drawerOverlay = document.getElementById("drawer-overlay");

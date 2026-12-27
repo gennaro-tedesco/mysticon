@@ -138,8 +138,6 @@ body.page-collections {
   grid-row: 1;
   position: relative;
   height: 100%;
-  opacity: 0;
-  animation: logoReveal 1.3s ease-out 0.2s forwards;
   -webkit-mask-image: linear-gradient(to right,  transparent 0%, black 18%, black 100%),
                       linear-gradient(to bottom, transparent 0%, black 12%, black 84%, transparent 100%);
   -webkit-mask-composite: source-in;
@@ -154,17 +152,20 @@ body.page-collections {
   object-fit: cover;
   object-position: center;
   display: block;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1.8s ease-out, transform 1.8s ease-out;
+}
+
+.hero-logo.is-visible img,
+.collections-art.is-visible img {
+  opacity: 1;
+  transform: scale(1);
 }
 
 [data-theme="dark"] .hero-logo img,
 [data-theme="dark"] .collections-art img {
   filter: brightness(0.62) saturate(0.95) contrast(1.1);
-}
-
-@keyframes logoReveal {
-  0%   { opacity: 0; filter: blur(24px); }
-  60%  { opacity: 0.8; filter: blur(4px); }
-  100% { opacity: 1; filter: blur(0px); }
 }
 
 /* Title — vertically centred in the left column */
@@ -514,8 +515,16 @@ body.page-collections {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .card {
+  .card,
+  .hero-logo img,
+  .collections-art img {
     transition: none;
+  }
+
+  .hero-logo img,
+  .collections-art img {
+    opacity: 1;
+    transform: none;
   }
 }
 
@@ -544,8 +553,6 @@ body.page-collections {
   position: relative;
   height: 100%;
   min-height: 0;
-  opacity: 0;
-  animation: collectionsLogoReveal 1.3s ease-out 0.2s forwards;
   pointer-events: none;
   -webkit-mask-image: linear-gradient(to right,  transparent 0%, black 16%, black 100%),
                       linear-gradient(to bottom, transparent 0%, black 10%, black 80%, transparent 100%);
@@ -555,18 +562,15 @@ body.page-collections {
   mask-composite: intersect;
 }
 
-@keyframes collectionsLogoReveal {
-  0%   { opacity: 0; filter: blur(24px); }
-  60%  { opacity: 0.8; filter: blur(4px); }
-  100% { opacity: 1; filter: blur(0px); }
-}
-
 .collections-art img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center;
   display: block;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1.8s ease-out, transform 1.8s ease-out;
 }
 
 /* Hover panel — fixed right side */
