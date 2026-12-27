@@ -466,7 +466,6 @@ body.page-collections {
   overflow-y: auto;
   overflow-x: hidden;
   scrollbar-width: none;
-  border-top: 1px solid var(--border-hairline);
 }
 
 .card-grid::-webkit-scrollbar {
@@ -477,7 +476,6 @@ body.page-collections {
   appearance: none;
   background: none;
   border: none;
-  border-bottom: 1px solid var(--border-hairline);
   border-radius: 0;
   width: 100%;
   flex: 0 0 auto;
@@ -493,7 +491,7 @@ body.page-collections {
   text-decoration: none;
   color: var(--ink-primary);
   transition: background 160ms ease, box-shadow 160ms ease,
-    border-radius 160ms ease, border-bottom-color 160ms ease;
+    border-radius 160ms ease;
 }
 
 .card[hidden] {
@@ -503,7 +501,6 @@ body.page-collections {
 .card:hover,
 .card:focus-visible {
   border-radius: 8px;
-  border-bottom-color: transparent;
   background: linear-gradient(
     105deg,
     color-mix(in srgb, var(--accent) 15%, var(--bg-canvas)),
