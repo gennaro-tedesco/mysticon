@@ -369,11 +369,15 @@ if (grid) {
     if (e.key === "Escape") closeModal();
   });
 
+  const cardEntries = [];
   books.forEach((book) => {
     const card = document.createElement("button");
     card.type = "button";
     card.className = "card";
-    card.innerHTML = `<span class="card-title">${book.title}</span>`;
+    card.innerHTML = `
+      <span class="card-title">${book.title}</span>
+      <span class="card-arrow" aria-hidden="true"><i data-lucide="chevron-right"></i></span>
+    `;
 
     if (canHover) {
       card.addEventListener("mouseenter", () => {
@@ -403,6 +407,27 @@ if (grid) {
     }
     card.addEventListener("click", () => openModal(book));
 
+    cardEntries.push({ el: card, book });
     grid.appendChild(card);
+  });
+
+  if (typeof lucide !== "undefined") lucide.createIcons();
+
+  const searchInput = document.getElementById("collection-search");
+  const emptyEl = document.getElementById("collections-empty");
+
+  searchInput?.addEventListener("input", () => {
+    const query = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+
+    cardEntries.forEach(({ el, book }) => {
+      const match = book.title.toLowerCase().includes(query);
+      el.hidden = !match;
+      if (match) visible++;
+    });
+
+    emptyEl.hidden = visible > 0;
+    grid.scrollTop = 0;
+    if (panel) panel.classList.remove("visible");
   });
 }

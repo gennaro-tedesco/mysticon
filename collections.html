@@ -33,11 +33,19 @@
   </nav>
 
   <main class="collections-page">
-    <div class="collections-bg-logo">
+    <section class="collections-panel">
+      <div class="collections-search">
+        <i data-lucide="search" aria-hidden="true"></i>
+        <input type="search" id="collection-search" placeholder="Search…" aria-label="Search collections"
+          autocomplete="off" spellcheck="false">
+      </div>
+      <p class="collections-empty" id="collections-empty" hidden>No matching collections.</p>
+      <div class="card-grid" id="card-grid"></div>
+    </section>
+    <div class="collections-art">
       <img src="https://github.com/user-attachments/assets/1f3709cc-6eec-4a49-bf6b-8ae43ddf4fb7"
         alt="">
     </div>
-    <div class="card-grid" id="card-grid"></div>
   </main>
 
   <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
