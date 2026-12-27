@@ -6,8 +6,6 @@ const ABOUT_TEXT = `
     <li>Download the relevant dictionary</li>
     <li>Copy it into the appropriate folder on your target device</li>
   </ul>
-  <h2 class="drawer-section-title">Acknowledgments</h2>
-  <p class="drawer-body">We would like to acknowledge <a class="drawer-link" href="https://www.fandom.com" target="_blank" rel="noopener">www.fandom.com</a>, especially for long series where condensed spoiler free summary have been greatly beneficial.</p>
   <p class="drawer-copyright">&copy; Gennaro Tedesco</p>
 `;
 
@@ -25,6 +23,20 @@ if (themeBtn) {
     localStorage.setItem("theme", next);
   });
 }
+
+// Illustration fade-in once the artwork is available
+document.querySelectorAll(".hero-logo, .collections-art").forEach((el) => {
+  const img = el.querySelector("img");
+  const reveal = () => el.classList.add("is-visible");
+
+  if (!img || img.complete) {
+    reveal();
+    return;
+  }
+
+  img.addEventListener("load", reveal, { once: true });
+  img.addEventListener("error", reveal, { once: true });
+});
 
 // Drawer (all pages)
 const drawer = document.getElementById("drawer");
@@ -369,10 +381,12 @@ if (grid) {
     if (e.key === "Escape") closeModal();
   });
 
+  const cardEntries = [];
   books.forEach((book) => {
     const card = document.createElement("button");
     card.type = "button";
     card.className = "card";
+    card.setAttribute("aria-label", `Download options for ${book.title}`);
     card.innerHTML = `<span class="card-title">${book.title}</span>`;
 
     if (canHover) {
@@ -403,6 +417,25 @@ if (grid) {
     }
     card.addEventListener("click", () => openModal(book));
 
+    cardEntries.push({ el: card, book });
     grid.appendChild(card);
+  });
+
+  const searchInput = document.getElementById("collection-search");
+  const emptyEl = document.getElementById("collections-empty");
+
+  searchInput?.addEventListener("input", () => {
+    const query = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+
+    cardEntries.forEach(({ el, book }) => {
+      const match = book.title.toLowerCase().includes(query);
+      el.hidden = !match;
+      if (match) visible++;
+    });
+
+    emptyEl.hidden = visible > 0;
+    grid.scrollTop = 0;
+    if (panel) panel.classList.remove("visible");
   });
 }
