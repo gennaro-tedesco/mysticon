@@ -130,6 +130,7 @@ if (grid) {
       files: ["Agatha.dict", "Agatha.idx", "Agatha.ifo", "Agatha.syn"].map(
         (n) => ({ path: `agatha/dict/${n}`, name: n }),
       ),
+      sources: ["disambiguation", "marple", "others", "poirot"].map((n) => `agatha/${n}.stardict`),
       zipName: "agatha.zip",
     },
     {
@@ -140,6 +141,7 @@ if (grid) {
       files: ["malazan.dict", "malazan.idx", "malazan.ifo", "malazan.syn"].map(
         (n) => ({ path: `malazan/dict/${n}`, name: n }),
       ),
+      sources: ["ascendants", "bon", "bridgeburners", "dg", "disambiguation", "dod", "gotm", "hoc", "locations", "moi", "mt", "peoples", "rg", "tcg", "trivia", "tth"].map((n) => `malazan/${n}.stardict`),
       zipName: "malazan.zip",
     },
     {
@@ -151,6 +153,7 @@ if (grid) {
         path: `memory_sorrow_thorn/dict/${n}`,
         name: n,
       })),
+      sources: ["characters", "disambiguation", "places", "trivia"].map((n) => `memory_sorrow_thorn/${n}.stardict`),
       zipName: "mst.zip",
     },
     {
@@ -164,6 +167,7 @@ if (grid) {
         "zamonien.ifo",
         "zamonien.syn",
       ].map((n) => ({ path: `zamonien/dict/${n}`, name: n })),
+      sources: ["characters", "daseinsformen", "locations", "trivia"].map((n) => `zamonien/${n}.stardict`),
       zipName: "zamonien.zip",
     },
     {
@@ -177,6 +181,7 @@ if (grid) {
         "Tolkien.ifo",
         "Tolkien.syn",
       ].map((n) => ({ path: `tolkien/dict/${n}`, name: n })),
+      sources: ["characters", "disambiguation", "locations", "races", "trivia"].map((n) => `tolkien/${n}.stardict`),
       zipName: "tolkien.zip",
     },
     {
@@ -190,6 +195,7 @@ if (grid) {
         "the_black_company.ifo",
         "the_black_company.syn",
       ].map((n) => ({ path: `the_black_company/dict/${n}`, name: n })),
+      sources: ["characters", "locations", "trivia"].map((n) => `the_black_company/${n}.stardict`),
       zipName: "the_black_company.zip",
     },
     {
@@ -203,6 +209,7 @@ if (grid) {
         "krieg_und_frieden.ifo",
         "krieg_und_frieden.syn",
       ].map((n) => ({ path: `krieg_frieden/dict/${n}`, name: n })),
+      sources: ["characters", "disambiguation"].map((n) => `krieg_frieden/${n}.stardict`),
       zipName: "krieg_und_frieden.zip",
     },
     {
@@ -219,6 +226,7 @@ if (grid) {
         path: `second_apocalypse/dict/${n}`,
         name: n,
       })),
+      sources: ["characters", "disambiguation", "places", "trivia"].map((n) => `second_apocalypse/${n}.stardict`),
       zipName: "second_apocalypse.zip",
     },
   ];
@@ -381,16 +389,222 @@ if (grid) {
     if (e.key === "Escape") closeModal();
   });
 
+  const browser = document.getElementById("entry-browser");
+  const art = document.querySelector(".collections-art");
+  const entrySearch = document.getElementById("entry-search");
+  const dropdown = document.getElementById("entry-dropdown");
+  const entryPanel = document.getElementById("entry-panel");
+  const definition = document.getElementById("entry-definition");
+  let activeBook = null;
+  let browserOpener = null;
+  let entries = [];
+  let currentFound = [];
+  let loadToken = 0;
+  const entriesCache = new Map();
+
+  function selectEntry(entry) {
+    entryPanel.hidden = false;
+    definition.innerHTML = `<h2></h2><div class="entry-body"></div>`;
+    definition.querySelector("h2").textContent = entry.names[0];
+    definition.querySelector(".entry-body").innerHTML = entry.body;
+    definition.scrollTop = 0;
+  }
+
+  function showMatches() {
+    if (!entries.length) {
+      dropdown.hidden = true;
+      return;
+    }
+    const query = entrySearch.value.trim().toLocaleLowerCase();
+    if (!query) {
+      dropdown.hidden = true;
+      dropdown.replaceChildren();
+      entryPanel.hidden = true;
+      return;
+    }
+    const matchesQuery = (searchName) =>
+      searchName.lowered.startsWith(query) ||
+      searchName.words.some((word) => word.startsWith(query));
+    currentFound = entries.flatMap((entry) => {
+      const primaryMatch = matchesQuery(entry.search[0]);
+      const alias = primaryMatch
+        ? undefined
+        : entry.search.slice(1).find(matchesQuery)?.text;
+      return primaryMatch || alias ? [{ entry, primaryMatch, alias }] : [];
+    });
+    dropdown.replaceChildren();
+    dropdown.hidden = false;
+    entryPanel.hidden = true;
+    const fragment = document.createDocumentFragment();
+    currentFound.forEach(({ entry, primaryMatch, alias }, index) => {
+      const option = document.createElement("button");
+      option.type = "button";
+      option.className = "entry-option";
+      option.dataset.index = index;
+      option.textContent = entry.duplicate
+        ? `${entry.names[0]} · ${entry.sourceLabel}`
+        : entry.names[0];
+      if (!primaryMatch && alias) {
+        const aliasLabel = document.createElement("span");
+        aliasLabel.className = "entry-option-alias";
+        aliasLabel.textContent = ` · ${alias}`;
+        option.appendChild(aliasLabel);
+      }
+      fragment.appendChild(option);
+    });
+    dropdown.appendChild(fragment);
+    if (!currentFound.length) {
+      const empty = document.createElement("div");
+      empty.className = "entry-dropdown-empty";
+      empty.textContent = "No matching entries.";
+      dropdown.appendChild(empty);
+    }
+  }
+
+  definition.addEventListener("click", (e) => {
+    const link = e.target.closest('a[href^="bword://"]');
+    if (!link) return;
+    e.preventDefault();
+    let reference;
+    try {
+      reference = decodeURIComponent(link.getAttribute("href").slice(8));
+    } catch {
+      return;
+    }
+    const separator = reference.indexOf(".stardict?");
+    const source = separator < 0 ? null : reference.slice(0, separator + 9);
+    const target = separator < 0 ? reference : reference.slice(separator + 10);
+    const targetLowered = target.toLocaleLowerCase();
+    const exact = entries.find((entry) =>
+      (!source || entry.source.endsWith(`/${source}`)) &&
+      entry.search.some((searchName) => searchName.lowered === targetLowered),
+    );
+    entrySearch.value = target;
+    if (exact) {
+      selectEntry(exact);
+      dropdown.hidden = true;
+    } else {
+      showMatches();
+    }
+    entrySearch.focus();
+  });
+
+  async function openBrowser(book) {
+    const token = ++loadToken;
+    browserOpener = document.activeElement;
+    activeBook = book;
+    entries = [];
+    currentFound = [];
+    entrySearch.value = "";
+    dropdown.replaceChildren();
+    dropdown.hidden = true;
+    entryPanel.hidden = true;
+    panel?.classList.remove("visible");
+    art.classList.add("browsing");
+    browser.classList.add("open");
+    browser.setAttribute("aria-hidden", "false");
+    entrySearch.focus();
+    try {
+      if (entriesCache.has(book.title)) {
+        entries = entriesCache.get(book.title);
+      } else {
+        const sources = await Promise.all(book.sources.map(async (path) => {
+          const response = await fetch(path);
+          if (!response.ok) throw new Error(`HTTP ${response.status}`);
+          return { path, text: await response.text() };
+        }));
+        if (token !== loadToken || activeBook !== book) return;
+        entries = sources.flatMap(({ path, text }) => text.split(/\r?\n/).flatMap((line) => {
+          const tab = line.indexOf("\t");
+          return tab < 0 ? [] : [{
+            names: line.slice(0, tab).split("|"),
+            body: line.slice(tab + 1),
+            source: path,
+          }];
+        })).sort((a, b) => a.names[0].localeCompare(b.names[0]));
+        const nameCounts = new Map();
+        for (const entry of entries) {
+          nameCounts.set(entry.names[0], (nameCounts.get(entry.names[0]) || 0) + 1);
+        }
+        for (const entry of entries) {
+          entry.duplicate = nameCounts.get(entry.names[0]) > 1;
+          entry.sourceLabel = entry.source.split("/").pop().replace(".stardict", "");
+          entry.search = entry.names.map((name) => {
+            const lowered = name.toLocaleLowerCase();
+            return { text: name, lowered, words: lowered.split(/[^\p{L}\p{N}]+/u) };
+          });
+        }
+        entriesCache.set(book.title, entries);
+      }
+      if (token !== loadToken || activeBook !== book) return;
+      showMatches();
+    } catch {
+      if (token === loadToken && activeBook === book) {
+        entryPanel.hidden = false;
+        definition.textContent = "Entries could not be loaded.";
+      }
+    }
+  }
+
+  function closeBrowser(deferFocus = false) {
+    loadToken++;
+    activeBook = null;
+    entries = [];
+    currentFound = [];
+    dropdown.hidden = true;
+    entryPanel.hidden = true;
+    browser.classList.remove("open");
+    browser.setAttribute("aria-hidden", "true");
+    art.classList.remove("browsing");
+    const opener = browserOpener;
+    browserOpener = null;
+    if (deferFocus) {
+      setTimeout(() => {
+        if (document.activeElement === document.body) opener?.focus();
+      }, 0);
+    } else {
+      opener?.focus();
+    }
+  }
+
+  entrySearch.addEventListener("input", showMatches);
+  dropdown.addEventListener("click", (e) => {
+    const option = e.target.closest(".entry-option");
+    const entry = option && currentFound[Number(option.dataset.index)]?.entry;
+    if (!entry) return;
+    entrySearch.value = entry.names[0];
+    selectEntry(entry);
+    dropdown.hidden = true;
+    entrySearch.focus();
+  });
+  document.addEventListener("pointerdown", (e) => {
+    if (activeBook && !browser.contains(e.target)) closeBrowser(true);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && activeBook) closeBrowser();
+  });
+
   const cardEntries = [];
   books.forEach((book) => {
     const card = document.createElement("button");
     card.type = "button";
     card.className = "card";
-    card.setAttribute("aria-label", `Download options for ${book.title}`);
+    card.setAttribute("aria-label", `${book.sources ? "Browse" : "Download options for"} ${book.title}`);
     card.innerHTML = `<span class="card-title">${book.title}</span>`;
 
+    card.addEventListener("click", () => book.sources ? openBrowser(book) : openModal(book));
+
+    const row = document.createElement("div");
+    row.className = "card-row";
+    const download = document.createElement("button");
+    download.type = "button";
+    download.className = "card-download";
+    download.setAttribute("aria-label", `Download ${book.title}`);
+    download.innerHTML = '<i data-lucide="download" aria-hidden="true"></i>';
+    download.addEventListener("click", () => openModal(book));
+    row.append(card, download);
     if (canHover) {
-      card.addEventListener("mouseenter", () => {
+      row.addEventListener("mouseenter", () => {
         panel.classList.remove("visible");
         panel.classList.add("reset");
 
@@ -411,15 +625,14 @@ if (grid) {
         panel.classList.add("visible");
       });
 
-      card.addEventListener("mouseleave", () =>
+      row.addEventListener("mouseleave", () =>
         panel.classList.remove("visible"),
       );
     }
-    card.addEventListener("click", () => openModal(book));
-
-    cardEntries.push({ el: card, book });
-    grid.appendChild(card);
+    cardEntries.push({ el: row, book });
+    grid.appendChild(row);
   });
+  if (typeof lucide !== "undefined") lucide.createIcons();
 
   const searchInput = document.getElementById("collection-search");
   const emptyEl = document.getElementById("collections-empty");
