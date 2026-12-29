@@ -1,0 +1,199 @@
+{
+  "collections": [
+    {
+      "title": "The Warlord Chronicles",
+      "author": "Bernard Cornwell",
+      "lang": "EN",
+      "format": "Kindle",
+      "files": [
+        {
+          "path": "the_warlord_chronicles/warlord_chronicles.mobi",
+          "name": "warlord_chronicles.mobi"
+        }
+      ],
+      "zipName": null
+    },
+    {
+      "title": "Die Hexer Saga",
+      "author": "Andrzej Sapkowski",
+      "lang": "DE",
+      "format": "Kindle",
+      "files": [{ "path": "hexer/hexer.mobi", "name": "hexer.mobi" }],
+      "zipName": null
+    },
+    {
+      "title": "Agatha Christie",
+      "author": "Agatha Christie",
+      "lang": "EN",
+      "format": "StarDict",
+      "files": [
+        { "path": "agatha/dict/Agatha.dict", "name": "Agatha.dict" },
+        { "path": "agatha/dict/Agatha.idx", "name": "Agatha.idx" },
+        { "path": "agatha/dict/Agatha.ifo", "name": "Agatha.ifo" },
+        { "path": "agatha/dict/Agatha.syn", "name": "Agatha.syn" }
+      ],
+      "sources": [
+        "agatha/disambiguation.stardict",
+        "agatha/marple.stardict",
+        "agatha/others.stardict",
+        "agatha/poirot.stardict"
+      ],
+      "zipName": "agatha.zip"
+    },
+    {
+      "title": "Malazan Book of the Fallen",
+      "author": "Steven Erikson",
+      "lang": "EN",
+      "format": "StarDict",
+      "files": [
+        { "path": "malazan/dict/malazan.dict", "name": "malazan.dict" },
+        { "path": "malazan/dict/malazan.idx", "name": "malazan.idx" },
+        { "path": "malazan/dict/malazan.ifo", "name": "malazan.ifo" },
+        { "path": "malazan/dict/malazan.syn", "name": "malazan.syn" }
+      ],
+      "sources": [
+        "malazan/ascendants.stardict",
+        "malazan/bon.stardict",
+        "malazan/bridgeburners.stardict",
+        "malazan/dg.stardict",
+        "malazan/disambiguation.stardict",
+        "malazan/dod.stardict",
+        "malazan/gotm.stardict",
+        "malazan/hoc.stardict",
+        "malazan/locations.stardict",
+        "malazan/moi.stardict",
+        "malazan/mt.stardict",
+        "malazan/peoples.stardict",
+        "malazan/rg.stardict",
+        "malazan/tcg.stardict",
+        "malazan/trivia.stardict",
+        "malazan/tth.stardict"
+      ],
+      "zipName": "malazan.zip"
+    },
+    {
+      "title": "Memory, Sorrow and Thorn",
+      "author": "Tad Williams",
+      "lang": "EN",
+      "format": "StarDict",
+      "files": [
+        { "path": "memory_sorrow_thorn/dict/mst.dict", "name": "mst.dict" },
+        { "path": "memory_sorrow_thorn/dict/mst.idx", "name": "mst.idx" },
+        { "path": "memory_sorrow_thorn/dict/mst.ifo", "name": "mst.ifo" },
+        { "path": "memory_sorrow_thorn/dict/mst.syn", "name": "mst.syn" }
+      ],
+      "sources": [
+        "memory_sorrow_thorn/characters.stardict",
+        "memory_sorrow_thorn/disambiguation.stardict",
+        "memory_sorrow_thorn/places.stardict",
+        "memory_sorrow_thorn/trivia.stardict"
+      ],
+      "zipName": "mst.zip"
+    },
+    {
+      "title": "Zamonien",
+      "author": "Walter Moers",
+      "lang": "DE",
+      "format": "StarDict",
+      "files": [
+        { "path": "zamonien/dict/zamonien.dict", "name": "zamonien.dict" },
+        { "path": "zamonien/dict/zamonien.idx", "name": "zamonien.idx" },
+        { "path": "zamonien/dict/zamonien.ifo", "name": "zamonien.ifo" },
+        { "path": "zamonien/dict/zamonien.syn", "name": "zamonien.syn" }
+      ],
+      "sources": [
+        "zamonien/characters.stardict",
+        "zamonien/daseinsformen.stardict",
+        "zamonien/locations.stardict",
+        "zamonien/trivia.stardict"
+      ],
+      "zipName": "zamonien.zip"
+    },
+    {
+      "title": "Tolkien",
+      "author": "J.R.R. Tolkien",
+      "lang": "EN",
+      "format": "StarDict",
+      "files": [
+        { "path": "tolkien/dict/Tolkien.dict", "name": "Tolkien.dict" },
+        { "path": "tolkien/dict/Tolkien.idx", "name": "Tolkien.idx" },
+        { "path": "tolkien/dict/Tolkien.ifo", "name": "Tolkien.ifo" },
+        { "path": "tolkien/dict/Tolkien.syn", "name": "Tolkien.syn" }
+      ],
+      "sources": [
+        "tolkien/characters.stardict",
+        "tolkien/disambiguation.stardict",
+        "tolkien/locations.stardict",
+        "tolkien/races.stardict",
+        "tolkien/trivia.stardict"
+      ],
+      "zipName": "tolkien.zip"
+    },
+    {
+      "title": "The Black Company",
+      "author": "Glen Cook",
+      "lang": "EN",
+      "format": "StarDict",
+      "files": [
+        {
+          "path": "the_black_company/dict/the_black_company.dict",
+          "name": "the_black_company.dict"
+        },
+        {
+          "path": "the_black_company/dict/the_black_company.idx",
+          "name": "the_black_company.idx"
+        },
+        {
+          "path": "the_black_company/dict/the_black_company.ifo",
+          "name": "the_black_company.ifo"
+        },
+        {
+          "path": "the_black_company/dict/the_black_company.syn",
+          "name": "the_black_company.syn"
+        }
+      ],
+      "sources": [
+        "the_black_company/characters.stardict",
+        "the_black_company/locations.stardict",
+        "the_black_company/trivia.stardict"
+      ],
+      "zipName": "the_black_company.zip"
+    },
+    {
+      "title": "Krieg und Frieden",
+      "author": "Lew Tolstoi",
+      "lang": "DE",
+      "format": "StarDict",
+      "files": [
+        { "path": "krieg_frieden/dict/krieg_und_frieden.dict", "name": "krieg_und_frieden.dict" },
+        { "path": "krieg_frieden/dict/krieg_und_frieden.idx", "name": "krieg_und_frieden.idx" },
+        { "path": "krieg_frieden/dict/krieg_und_frieden.ifo", "name": "krieg_und_frieden.ifo" },
+        { "path": "krieg_frieden/dict/krieg_und_frieden.syn", "name": "krieg_und_frieden.syn" }
+      ],
+      "sources": [
+        "krieg_frieden/characters.stardict",
+        "krieg_frieden/disambiguation.stardict"
+      ],
+      "zipName": "krieg_und_frieden.zip"
+    },
+    {
+      "title": "The Second Apocalypse",
+      "author": "R. Scott Bakker",
+      "lang": "EN",
+      "format": "StarDict",
+      "files": [
+        { "path": "second_apocalypse/dict/second_apocalypse.dict", "name": "second_apocalypse.dict" },
+        { "path": "second_apocalypse/dict/second_apocalypse.idx", "name": "second_apocalypse.idx" },
+        { "path": "second_apocalypse/dict/second_apocalypse.ifo", "name": "second_apocalypse.ifo" },
+        { "path": "second_apocalypse/dict/second_apocalypse.syn", "name": "second_apocalypse.syn" }
+      ],
+      "sources": [
+        "second_apocalypse/characters.stardict",
+        "second_apocalypse/disambiguation.stardict",
+        "second_apocalypse/places.stardict",
+        "second_apocalypse/trivia.stardict"
+      ],
+      "zipName": "second_apocalypse.zip"
+    }
+  ]
+}

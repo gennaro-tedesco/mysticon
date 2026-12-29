@@ -99,137 +99,19 @@ document.addEventListener("keydown", (e) => {
 
 // Collections page
 const grid = document.getElementById("card-grid");
-if (grid) {
-  const books = [
-    {
-      title: "The Warlord Chronicles",
-      author: "Bernard Cornwell",
-      lang: "EN",
-      format: "Kindle",
-      files: [
-        {
-          path: "the_warlord_chronicles/warlord_chronicles.mobi",
-          name: "warlord_chronicles.mobi",
-        },
-      ],
-      zipName: null,
-    },
-    {
-      title: "Die Hexer Saga",
-      author: "Andrzej Sapkowski",
-      lang: "DE",
-      format: "Kindle",
-      files: [{ path: "hexer/hexer.mobi", name: "hexer.mobi" }],
-      zipName: null,
-    },
-    {
-      title: "Agatha Christie",
-      author: "Agatha Christie",
-      lang: "EN",
-      format: "StarDict",
-      files: ["Agatha.dict", "Agatha.idx", "Agatha.ifo", "Agatha.syn"].map(
-        (n) => ({ path: `agatha/dict/${n}`, name: n }),
-      ),
-      sources: ["disambiguation", "marple", "others", "poirot"].map((n) => `agatha/${n}.stardict`),
-      zipName: "agatha.zip",
-    },
-    {
-      title: "Malazan Book of the Fallen",
-      author: "Steven Erikson",
-      lang: "EN",
-      format: "StarDict",
-      files: ["malazan.dict", "malazan.idx", "malazan.ifo", "malazan.syn"].map(
-        (n) => ({ path: `malazan/dict/${n}`, name: n }),
-      ),
-      sources: ["ascendants", "bon", "bridgeburners", "dg", "disambiguation", "dod", "gotm", "hoc", "locations", "moi", "mt", "peoples", "rg", "tcg", "trivia", "tth"].map((n) => `malazan/${n}.stardict`),
-      zipName: "malazan.zip",
-    },
-    {
-      title: "Memory, Sorrow and Thorn",
-      author: "Tad Williams",
-      lang: "EN",
-      format: "StarDict",
-      files: ["mst.dict", "mst.idx", "mst.ifo", "mst.syn"].map((n) => ({
-        path: `memory_sorrow_thorn/dict/${n}`,
-        name: n,
-      })),
-      sources: ["characters", "disambiguation", "places", "trivia"].map((n) => `memory_sorrow_thorn/${n}.stardict`),
-      zipName: "mst.zip",
-    },
-    {
-      title: "Zamonien",
-      author: "Walter Moers",
-      lang: "DE",
-      format: "StarDict",
-      files: [
-        "zamonien.dict",
-        "zamonien.idx",
-        "zamonien.ifo",
-        "zamonien.syn",
-      ].map((n) => ({ path: `zamonien/dict/${n}`, name: n })),
-      sources: ["characters", "daseinsformen", "locations", "trivia"].map((n) => `zamonien/${n}.stardict`),
-      zipName: "zamonien.zip",
-    },
-    {
-      title: "Tolkien",
-      author: "J.R.R. Tolkien",
-      lang: "EN",
-      format: "StarDict",
-      files: [
-        "Tolkien.dict",
-        "Tolkien.idx",
-        "Tolkien.ifo",
-        "Tolkien.syn",
-      ].map((n) => ({ path: `tolkien/dict/${n}`, name: n })),
-      sources: ["characters", "disambiguation", "locations", "races", "trivia"].map((n) => `tolkien/${n}.stardict`),
-      zipName: "tolkien.zip",
-    },
-    {
-      title: "The Black Company",
-      author: "Glen Cook",
-      lang: "EN",
-      format: "StarDict",
-      files: [
-        "the_black_company.dict",
-        "the_black_company.idx",
-        "the_black_company.ifo",
-        "the_black_company.syn",
-      ].map((n) => ({ path: `the_black_company/dict/${n}`, name: n })),
-      sources: ["characters", "locations", "trivia"].map((n) => `the_black_company/${n}.stardict`),
-      zipName: "the_black_company.zip",
-    },
-    {
-      title: "Krieg und Frieden",
-      author: "Lew Tolstoi",
-      lang: "DE",
-      format: "StarDict",
-      files: [
-        "krieg_und_frieden.dict",
-        "krieg_und_frieden.idx",
-        "krieg_und_frieden.ifo",
-        "krieg_und_frieden.syn",
-      ].map((n) => ({ path: `krieg_frieden/dict/${n}`, name: n })),
-      sources: ["characters", "disambiguation"].map((n) => `krieg_frieden/${n}.stardict`),
-      zipName: "krieg_und_frieden.zip",
-    },
-    {
-      title: "The Second Apocalypse",
-      author: "R. Scott Bakker",
-      lang: "EN",
-      format: "StarDict",
-      files: [
-        "second_apocalypse.dict",
-        "second_apocalypse.idx",
-        "second_apocalypse.ifo",
-        "second_apocalypse.syn",
-      ].map((n) => ({
-        path: `second_apocalypse/dict/${n}`,
-        name: n,
-      })),
-      sources: ["characters", "disambiguation", "places", "trivia"].map((n) => `second_apocalypse/${n}.stardict`),
-      zipName: "second_apocalypse.zip",
-    },
-  ];
+if (grid) (async () => {
+  let books;
+  try {
+    const res = await fetch("collections.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    ({ collections: books } = await res.json());
+  } catch {
+    const msg = document.createElement("p");
+    msg.className = "collections-empty";
+    msg.textContent = "Collections could not be loaded.";
+    grid.replaceWith(msg);
+    return;
+  }
 
   // Fetch a single URL, reporting byte progress via onProgress(loaded, total)
   async function fetchWithProgress(url, onProgress) {
@@ -651,4 +533,4 @@ if (grid) {
     grid.scrollTop = 0;
     if (panel) panel.classList.remove("visible");
   });
-}
+})();
