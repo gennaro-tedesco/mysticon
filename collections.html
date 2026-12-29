@@ -42,8 +42,23 @@
       <p class="collections-empty" id="collections-empty" hidden>No matching collections.</p>
       <div class="card-grid" id="card-grid"></div>
     </section>
-    <div class="collections-art">
-      <img src="logo.jpg" alt="">
+    <div class="collections-stage">
+      <div class="collections-art">
+        <img src="logo.jpg" alt="">
+      </div>
+      <section class="entry-browser" id="entry-browser" aria-label="Dictionary browser" aria-hidden="true">
+        <div class="entry-search-wrap">
+          <div class="collections-search">
+            <i data-lucide="search" aria-hidden="true"></i>
+            <input type="search" id="entry-search" placeholder="search entry..." aria-label="Search entries"
+              autocomplete="off" spellcheck="false">
+          </div>
+          <div class="entry-dropdown" id="entry-dropdown" hidden></div>
+        </div>
+        <div class="entry-panel" id="entry-panel" hidden>
+          <div class="entry-definition" id="entry-definition"></div>
+        </div>
+      </section>
     </div>
   </main>
 
