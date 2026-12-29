@@ -391,7 +391,7 @@ if (grid) (async () => {
         entries = entriesCache.get(book.title);
       } else {
         const sources = await Promise.all(book.sources.map(async (path) => {
-          const response = await fetch(path);
+          const response = await fetch(`${RAW}/${path}`);
           if (!response.ok) throw new Error(`HTTP ${response.status}`);
           return { path, text: await response.text() };
         }));
