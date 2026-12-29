@@ -2,7 +2,7 @@
   <a href="https://gennaro-tedesco.github.io/mysticon">mysticon</a>
   <br>
   <br>
-  <img src="logo.jpg" width="300">
+  <img src="docs/logo.jpg" width="300">
   <br>
 </h1>
 
