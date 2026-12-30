@@ -76,6 +76,14 @@ function sliceFor(tree) {
   let focalId;
   if (tree.members) {
     included = new Set(tree.members);
+    if (tree.key.startsWith('house:')) {
+      for (const id of tree.members) {
+        const rels = byId.get(id).rels;
+        for (const relativeId of [...(rels.parents || []), ...(rels.spouses || []), ...(rels.children || [])]) {
+          if (byId.has(relativeId)) included.add(relativeId);
+        }
+      }
+    }
     focalId = tree.focalId;
   } else {
     const focal = byName.get(tree.focalName) || byId.get(componentTrees[0].focalId);
@@ -203,6 +211,25 @@ function buildHouseTrees(people) {
   return houses.sort((a, b) => a.label.localeCompare(b.label));
 }
 
+function centerTree() {
+  const svg = chart.svg;
+  const svgDim = svg.getBoundingClientRect();
+  const tree = chart.store.getTree();
+  const main = chart.store.getTreeMainDatum();
+  const dim = tree.dim;
+  const boundsCenter = { x: dim.width / 2 - dim.x_off, y: dim.height / 2 - dim.y_off };
+  const keepsMainVisible = Math.abs(main.x - boundsCenter.x) <= svgDim.width / 2
+    && Math.abs(main.y - boundsCenter.y) <= svgDim.height / 2;
+  const datum = keepsMainVisible ? boundsCenter : { x: main.x, y: main.y };
+  f3.handlers.cardToMiddle({
+    datum,
+    svg,
+    svg_dim: svgDim,
+    scale: 1,
+    transition_time: chart.store.state.transition_time,
+  });
+}
+
 function decorateLinks() {
   for (const path of chartEl.querySelectorAll('.links_view path.link')) {
     const link = path.__data__;
@@ -227,7 +254,8 @@ function renderTree(tree, focalIdOverride) {
   cardHtml.setOnCardClick((e, datum) => {
     if (!datum.data.data.name) return;
     chart.updateMainId(datum.data.id);
-    chart.updateTree({ tree_position: 'main_to_middle' });
+    chart.updateTree({ tree_position: 'inherit' });
+    centerTree();
     decorateLinks();
   });
 
@@ -262,7 +290,8 @@ function renderTree(tree, focalIdOverride) {
   });
 
   chart.updateMainId(mainId);
-  chart.updateTree({ initial: false, tree_position: 'main_to_middle' });
+  chart.updateTree({ initial: false, tree_position: 'inherit' });
+  centerTree();
   decorateLinks();
 }
 
@@ -339,7 +368,8 @@ function selectPerson(person) {
       return;
     }
     chart.updateMainId(person.id);
-    chart.updateTree({ tree_position: 'main_to_middle' });
+    chart.updateTree({ tree_position: 'inherit' });
+    centerTree();
     decorateLinks();
     return;
   }

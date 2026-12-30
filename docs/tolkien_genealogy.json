@@ -17563,5 +17563,3765 @@
         "tg-95ea0e940a183a"
       ]
     }
+  },
+  {
+    "id": "tg-a40017d584838f",
+    "data": {
+      "name": "Glorfindel",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Glorfindel",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-87f9e103e0a4c6",
+    "data": {
+      "name": "Ecthelion",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ecthelion",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b6d30b45faa2ed",
+    "data": {
+      "name": "Rog",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Rog",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-168042dfa2123d",
+    "data": {
+      "name": "Salgant",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Salgant",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-11822cd2dddd6b",
+    "data": {
+      "name": "Duilin",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Duilin",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-73447b600316b0",
+    "data": {
+      "name": "Penlod",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Penlod",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-27c007d471fd38",
+    "data": {
+      "name": "Enerdhil",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Enerdhil",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-236d260b605dd7",
+    "data": {
+      "name": "Elemmakil",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Elemmakil",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7a7e0cceeb6b7b",
+    "data": {
+      "name": "Voronwë",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Voronw%C3%AB",
+      "sourceStatus": "secondary",
+      "notes": "Mother was an unnamed Falathrim elf related to Círdan."
+    },
+    "rels": {
+      "parents": [
+        "tg-bb8c8ab9abc4a5"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-52947d0640c2cc",
+    "data": {
+      "name": "Beleg",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Beleg",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c5e1bab5600194",
+    "data": {
+      "name": "Mablung",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Mablung",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-2d9c375c492ae2",
+    "data": {
+      "name": "Daeron",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Daeron",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-066695df567609",
+    "data": {
+      "name": "Saeros",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Saeros",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b23b4e15ec7e1c",
+    "data": {
+      "name": "Orophin",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Orophin",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Haldir and Rúmil."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4a2f62ec6033e4",
+    "data": {
+      "name": "Amroth",
+      "gender": "M",
+      "race": "Elf",
+      "birth": "Before c. S.A. 730",
+      "death": "T.A. 1981",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Amroth",
+      "sourceStatus": "secondary",
+      "notes": "Betrothed to Nimrodel; not married."
+    },
+    "rels": {
+      "parents": [
+        "tg-c2a96af58f72ca"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c2a96af58f72ca",
+    "data": {
+      "name": "Amdír",
+      "gender": "M",
+      "race": "Elf",
+      "birth": "Before c. S.A. 730",
+      "death": "S.A. 3434",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Amd%C3%ADr",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-4a2f62ec6033e4"
+      ]
+    }
+  },
+  {
+    "id": "tg-854b7ab914ddb0",
+    "data": {
+      "name": "Erestor",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Erestor",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-09174aa451fbb4",
+    "data": {
+      "name": "Lindir",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Lindir",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-df7e3284f7574c",
+    "data": {
+      "name": "Círdan",
+      "gender": "M",
+      "race": "Elf",
+      "birth": "Between Y.T. 1050 and 1105",
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/C%C3%ADrdan",
+      "sourceStatus": "secondary",
+      "notes": "Kinsman of Thingol and Olwë; related to Voronwë through his mother."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-2693a538de29ba",
+    "data": {
+      "name": "Annael",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Annael",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-bb8c8ab9abc4a5",
+    "data": {
+      "name": "Aranwë",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Aranw%C3%AB",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-7a7e0cceeb6b7b"
+      ]
+    }
+  },
+  {
+    "id": "tg-86470162d7f46a",
+    "data": {
+      "name": "Edrahil",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Edrahil",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b51526acff823a",
+    "data": {
+      "name": "Lenwë",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Lenw%C3%AB",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-e4cd6513ae4ce1"
+      ]
+    }
+  },
+  {
+    "id": "tg-6b837de3312371",
+    "data": {
+      "name": "Gelmir (elf of Angrod)",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gelmir_%28elf_of_Angrod%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-04bcea8c537fda",
+    "data": {
+      "name": "Arminas",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Arminas",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-1ba40636307b14",
+    "data": {
+      "name": "Galion",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Galion",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4b7ed8efa47de4",
+    "data": {
+      "name": "Falathar",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Falathar",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-df4fba0bf03866",
+    "data": {
+      "name": "Erellont",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Erellont",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-52971a88e2506a",
+    "data": {
+      "name": "Aerandir",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Aerandir",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-0dc466aef40d69",
+    "data": {
+      "name": "Rúmil (elf of Lórien)",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/R%C3%BAmil_%28elf_of_L%C3%B3rien%29",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Haldir and Orophin."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7061c6c6b5f345",
+    "data": {
+      "name": "Rúmil (elf of Tirion)",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/R%C3%BAmil_%28elf_of_Tirion%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-55161ed87a3fa3",
+    "data": {
+      "name": "Galdor (elf of the Havens)",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Galdor_%28elf_of_the_Havens%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-e5628e839c8e85",
+    "data": {
+      "name": "Gildor",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gildor",
+      "sourceStatus": "secondary",
+      "notes": "Also known as Gildor Inglorion."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-e4cd6513ae4ce1",
+    "data": {
+      "name": "Denethor (king of the Laiquendi)",
+      "gender": "M",
+      "race": "Elf",
+      "birth": null,
+      "death": "Y.T. 1497",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Denethor_%28son_of_Lenw%C3%AB%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-b51526acff823a"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4ab467988da516",
+    "data": {
+      "name": "Elemmírë (Elf)",
+      "gender": null,
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Elemm%C3%ADr%C3%AB_%28Elf%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-627e4d0d27c858",
+    "data": {
+      "name": "Nimrodel",
+      "gender": "F",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Nimrodel",
+      "sourceStatus": "secondary",
+      "notes": "Betrothed to Amroth."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-fc85ff420bf4ff",
+    "data": {
+      "name": "Amárië",
+      "gender": "F",
+      "race": "Elf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Am%C3%A1ri%C3%AB",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a8b33b42c245c6",
+    "data": {
+      "name": "Bifur",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bifur",
+      "sourceStatus": "secondary",
+      "notes": "Cousin of Bofur and Bombur."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-9fe3e3d8a28b99",
+    "data": {
+      "name": "Bofur",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bofur",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Bombur; cousin of Bifur. Parents unknown."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-8c24ecfd601128",
+    "data": {
+      "name": "Bombur",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bombur",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Bofur; cousin of Bifur. Parents unknown."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7c34725464d417",
+    "data": {
+      "name": "Dori",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Dori",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Nori; cousin of Ori. Remote kinsman of Thorin."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a64203ba20e10a",
+    "data": {
+      "name": "Nori",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Nori",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Dori; cousin of Ori. Remote kinsman of Thorin."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-80f611ef0e7747",
+    "data": {
+      "name": "Ori",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ori",
+      "sourceStatus": "secondary",
+      "notes": "Cousin of Dori and Nori. Remote kinsman of Thorin."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c87b077ebc9495",
+    "data": {
+      "name": "Azaghâl",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Azagh%C3%A2l",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-43ac2b855d9799",
+    "data": {
+      "name": "Gamil Zirak",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gamil_Zirak",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-977dbaea3eedb9",
+    "data": {
+      "name": "Telchar",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Telchar",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ae923e9b2412c1",
+    "data": {
+      "name": "Mîm",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/M%C3%AEm",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-265bf0ff38eb83",
+        "tg-929e4ee226e36c"
+      ]
+    }
+  },
+  {
+    "id": "tg-265bf0ff38eb83",
+    "data": {
+      "name": "Ibun",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ibun",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-ae923e9b2412c1"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-929e4ee226e36c",
+    "data": {
+      "name": "Khîm",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Kh%C3%AEm",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-ae923e9b2412c1"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-529b875fc4190b",
+    "data": {
+      "name": "Narvi",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Narvi",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-74410bb3519e1b",
+    "data": {
+      "name": "Flói",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Fl%C3%B3i",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-d530b4354eab5a",
+    "data": {
+      "name": "Frár",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Fr%C3%A1r",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-efd2ae44882196",
+    "data": {
+      "name": "Lóni",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/L%C3%B3ni",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-973574e685ef7e",
+    "data": {
+      "name": "Náli",
+      "gender": "M",
+      "race": "Dwarf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/N%C3%A1li",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-aa3052862bc82d",
+    "data": {
+      "name": "Éothain",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/%C3%89othain",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-6b50cd77a69cc8",
+    "data": {
+      "name": "Elfhelm",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Elfhelm",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-52f70191cc8212",
+    "data": {
+      "name": "Erkenbrand",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Erkenbrand",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-048f3b943c885f",
+    "data": {
+      "name": "Gamling",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gamling",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4fc6bacbeb2ee6",
+    "data": {
+      "name": "Gríma",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gr%C3%ADma",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-9b6f7248ad213f",
+    "data": {
+      "name": "Grimbold",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Grimbold",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-72c8aadbc9c61d",
+    "data": {
+      "name": "Háma",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/H%C3%A1ma",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-0c504055ab2c9e",
+    "data": {
+      "name": "Déorwine",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/D%C3%A9orwine",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-32b6fac239961d",
+    "data": {
+      "name": "Dúnhere",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "15 March, T.A. 3019",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/D%C3%BAnhere",
+      "sourceStatus": "secondary",
+      "people": "Rohir",
+      "notes": "Nephew of Erkenbrand."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-96fe0f15a3a5e8",
+    "data": {
+      "name": "Guthláf",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Guthl%C3%A1f",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-3c885959e14e7c",
+    "data": {
+      "name": "Gárulf",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/G%C3%A1rulf",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-52eaf013f2702a",
+    "data": {
+      "name": "Gléowine",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gl%C3%A9owine",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-8e4617baea22f3",
+    "data": {
+      "name": "Ceorl",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ceorl",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-204c09eb1c30df",
+    "data": {
+      "name": "Fastred (rider of Rohan)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Fastred_%28rider_of_Rohan%29",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ec57bc4d91ec64",
+    "data": {
+      "name": "Harding (rider of Rohan)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Harding_%28rider_of_Rohan%29",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-f77890b8d21aed",
+    "data": {
+      "name": "Herefara",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Herefara",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-78f3c3780c5472",
+    "data": {
+      "name": "Herubrand",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Herubrand",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-95ade87203bfcb",
+    "data": {
+      "name": "Horn (rider of Rohan)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Horn_%28rider_of_Rohan%29",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-d5c93e032b8ab4",
+    "data": {
+      "name": "Wídfara",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/W%C3%ADdfara",
+      "sourceStatus": "secondary",
+      "people": "Rohir"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-55aef3fc9b5fc0",
+    "data": {
+      "name": "Beregond",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Beregond",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [
+        "tg-8c90b04806cd1b"
+      ],
+      "spouses": [],
+      "children": [
+        "tg-1eca6e2a612234",
+        "tg-2d3c36c27482f8"
+      ]
+    }
+  },
+  {
+    "id": "tg-1eca6e2a612234",
+    "data": {
+      "name": "Bergil",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bergil",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [
+        "tg-55aef3fc9b5fc0"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b8310221c6e28b",
+    "data": {
+      "name": "Iorlas",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Iorlas",
+      "sourceStatus": "secondary",
+      "people": "Gondorian",
+      "notes": "Uncle of Bergil; exact relationship to Beregond unknown."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b9fd017a88fb97",
+    "data": {
+      "name": "Anborn",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Anborn",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-1c25fee1173c6b",
+    "data": {
+      "name": "Angbor",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Angbor",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-31cfc267b1728c",
+    "data": {
+      "name": "Damrod",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Damrod",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ad3e3d56510e61",
+    "data": {
+      "name": "Derufin",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Derufin",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [
+        "tg-7b442b83ef7a7b"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-97457d61d1888f",
+    "data": {
+      "name": "Dervorin",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Dervorin",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7b442b83ef7a7b",
+    "data": {
+      "name": "Duinhir",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Duinhir",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-ad3e3d56510e61",
+        "tg-31794cb6730402"
+      ]
+    }
+  },
+  {
+    "id": "tg-673cb86d218341",
+    "data": {
+      "name": "Forlong",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Forlong",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-38bb2ffd039e1f",
+    "data": {
+      "name": "Golasgil",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Golasgil",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-8961e3743288b4",
+    "data": {
+      "name": "Hirgon",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Hirgon",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4a208faff43a55",
+    "data": {
+      "name": "Hirluin",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Hirluin",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-98488741d8fe33",
+    "data": {
+      "name": "Ingold",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ingold",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-31794cb6730402",
+    "data": {
+      "name": "Duilin (son of Duinhir)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Duilin_%28son_of_Duinhir%29",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [
+        "tg-7b442b83ef7a7b"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-101b132fd7961b",
+    "data": {
+      "name": "Mablung (ranger of Ithilien)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Mablung_%28ranger_of_Ithilien%29",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-51822f61f0ceb4",
+    "data": {
+      "name": "Húrin (Warden of the Keys)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/H%C3%BArin_%28Warden_of_the_Keys%29",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b48bd8a412d497",
+    "data": {
+      "name": "Targon",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Targon",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-8c90b04806cd1b",
+    "data": {
+      "name": "Baranor (man of Gondor)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Baranor_%28man_of_Gondor%29",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-55aef3fc9b5fc0"
+      ]
+    }
+  },
+  {
+    "id": "tg-2d3c36c27482f8",
+    "data": {
+      "name": "Borlas",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Borlas",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [
+        "tg-55aef3fc9b5fc0"
+      ],
+      "spouses": [],
+      "children": [
+        "tg-40b5c8f65ff4d1"
+      ]
+    }
+  },
+  {
+    "id": "tg-40b5c8f65ff4d1",
+    "data": {
+      "name": "Berelach",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Berelach",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [
+        "tg-2d3c36c27482f8"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ee4415d8e99375",
+    "data": {
+      "name": "Ioreth",
+      "gender": "F",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ioreth",
+      "sourceStatus": "secondary",
+      "people": "Gondorian"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b893f413951616",
+    "data": {
+      "name": "Halbarad",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Halbarad",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-fbef39c347a541",
+    "data": {
+      "name": "Bard",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "T.A. 2977",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bard",
+      "sourceStatus": "secondary",
+      "notes": "Descendant of Girion through undocumented generations."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-c5bc7f2f4a67d5"
+      ]
+    }
+  },
+  {
+    "id": "tg-c5bc7f2f4a67d5",
+    "data": {
+      "name": "Bain",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "T.A. 3007",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bain",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-fbef39c347a541"
+      ],
+      "spouses": [],
+      "children": [
+        "tg-090ed4316f1d99"
+      ]
+    }
+  },
+  {
+    "id": "tg-090ed4316f1d99",
+    "data": {
+      "name": "Brand",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "T.A. 3019",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Brand",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-c5bc7f2f4a67d5"
+      ],
+      "spouses": [],
+      "children": [
+        "tg-f060795c2e6786"
+      ]
+    }
+  },
+  {
+    "id": "tg-f060795c2e6786",
+    "data": {
+      "name": "Bard II",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bard_II",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-090ed4316f1d99"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b6a5ec4c651c5b",
+    "data": {
+      "name": "Girion",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "T.A. 2770",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Girion",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-2feb6086adb8bd",
+    "data": {
+      "name": "Beorn",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Beorn",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-806a1c86af4a31"
+      ]
+    }
+  },
+  {
+    "id": "tg-806a1c86af4a31",
+    "data": {
+      "name": "Grimbeorn",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Grimbeorn",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-2feb6086adb8bd"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-bfa0ad4acdd2da",
+    "data": {
+      "name": "Barliman Butterbur",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Barliman_Butterbur",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-613a5c9e593558",
+    "data": {
+      "name": "Bill Ferny",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bill_Ferny",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-44a8a9d5bc43b9",
+    "data": {
+      "name": "Harry Goatleaf",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Harry_Goatleaf",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-13ec2a961b5e38",
+    "data": {
+      "name": "Ghân-buri-Ghân",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gh%C3%A2n-buri-Gh%C3%A2n",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-d39310629df108",
+    "data": {
+      "name": "Mouth of Sauron",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Mouth_of_Sauron",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ad0734db7fd2a7",
+    "data": {
+      "name": "Angrim",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Angrim",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-ffab939b80f560"
+      ]
+    }
+  },
+  {
+    "id": "tg-82280d0e832a09",
+    "data": {
+      "name": "Arthad",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Arthad",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b8988a673c8821",
+    "data": {
+      "name": "Bór",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "F.A. 472",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/B%C3%B3r",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-250e10ebe9c897",
+        "tg-509a821d205453",
+        "tg-b53e1ffcbbc049"
+      ]
+    }
+  },
+  {
+    "id": "tg-250e10ebe9c897",
+    "data": {
+      "name": "Borlach",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "F.A. 472",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Borlach",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-b8988a673c8821"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-509a821d205453",
+    "data": {
+      "name": "Borlad",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "F.A. 472",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Borlad",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-b8988a673c8821"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b53e1ffcbbc049",
+    "data": {
+      "name": "Borthand",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "F.A. 472",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Borthand",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-b8988a673c8821"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ffab939b80f560",
+    "data": {
+      "name": "Gorlim",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": "F.A. 460",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gorlim",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-ad0734db7fd2a7"
+      ],
+      "spouses": [
+        "tg-3abc1be2d80799"
+      ],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4726d1076e0d3c",
+    "data": {
+      "name": "Gildor (outlaw)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gildor_%28outlaw%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-6de988a866efc7",
+    "data": {
+      "name": "Glirhuin",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Glirhuin",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ac7397f76ec99b",
+    "data": {
+      "name": "Hathaldir",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Hathaldir",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-57c466576c626d",
+    "data": {
+      "name": "Radhruin",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Radhruin",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c9818f3ef29e80",
+    "data": {
+      "name": "Ragnor",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ragnor",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-1e897a4d6bb554",
+    "data": {
+      "name": "Dagnir",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Dagnir",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-727fdacc6c6517",
+    "data": {
+      "name": "Lorgan",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Lorgan",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b7c6e764bd4f5a",
+    "data": {
+      "name": "Ohtar",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ohtar",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b384dd4c6abe51",
+    "data": {
+      "name": "Herumor",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Herumor",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7fee7c05f6f90d",
+    "data": {
+      "name": "Fuinur",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Fuinur",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ab35af4e15ec99",
+    "data": {
+      "name": "Ar-Adûnakhôr",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ar-Ad%C3%BBnakh%C3%B4r",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-5480d05d154b4b",
+    "data": {
+      "name": "Eärendur (Lord of Andúnië)",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/E%C3%A4rendur_%28Lord_of_And%C3%BAni%C3%AB%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-55cd1c02dc6abe",
+    "data": {
+      "name": "Ulfang",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ulfang",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-df391225d18678",
+        "tg-cc1b99b5307fdb",
+        "tg-a83bfc0b1c5c7a"
+      ]
+    }
+  },
+  {
+    "id": "tg-df391225d18678",
+    "data": {
+      "name": "Ulfast",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ulfast",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-55cd1c02dc6abe"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-cc1b99b5307fdb",
+    "data": {
+      "name": "Ulwarth",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ulwarth",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-55cd1c02dc6abe"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a83bfc0b1c5c7a",
+    "data": {
+      "name": "Uldor",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Uldor",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-55cd1c02dc6abe"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-3abc1be2d80799",
+    "data": {
+      "name": "Eilinel",
+      "gender": "F",
+      "race": "Man",
+      "birth": null,
+      "death": "c. F.A. 455",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Eilinel",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "tg-ffab939b80f560"
+      ],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-cdb25124832e7f",
+    "data": {
+      "name": "King of the Dead",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/King_of_the_Dead",
+      "sourceStatus": "secondary",
+      "notes": "Also known as the King of the Oathbreakers."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-6dc9439c295160",
+    "data": {
+      "name": "Witch-king",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Witch-king",
+      "sourceStatus": "secondary",
+      "people": "Nazgûl"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-d96fef88c655d2",
+    "data": {
+      "name": "Khamûl",
+      "gender": "M",
+      "race": "Man",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Kham%C3%BBl",
+      "sourceStatus": "secondary",
+      "people": "Nazgûl"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b2d4e48dee769d",
+    "data": {
+      "name": "Gollum",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gollum",
+      "sourceStatus": "secondary",
+      "notes": "Also known as Sméagol."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-bb3c4149b75401",
+    "data": {
+      "name": "Déagol",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/D%C3%A9agol",
+      "sourceStatus": "secondary",
+      "notes": "Kinsman of Sméagol."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-fff5fb92a1229d",
+    "data": {
+      "name": "Farmer Maggot",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Farmer_Maggot",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "tg-529ccd617553eb"
+      ],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-bd1cf349a0e762",
+    "data": {
+      "name": "Daddy Twofoot",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Daddy_Twofoot",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-554adc3edae099",
+    "data": {
+      "name": "Hob Hayward",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Hob_Hayward",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7d2f7fc6c551ba",
+    "data": {
+      "name": "Nob",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Nob",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-cd9fb1e148ccd8",
+    "data": {
+      "name": "Bob",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bob",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-19b116a104b160",
+    "data": {
+      "name": "Mr. Mugwort",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Mr._Mugwort",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-9ada1bef4eea54",
+    "data": {
+      "name": "Old Noakes",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Old_Noakes",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-25ab054d1df7e3",
+    "data": {
+      "name": "Robin Smallburrow",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Robin_Smallburrow",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-613f90793c51aa",
+    "data": {
+      "name": "Ted Sandyman",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ted_Sandyman",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-e6797304d29654",
+    "data": {
+      "name": "Tom Pickthorn",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Tom_Pickthorn",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-28899dbe0e3c68",
+    "data": {
+      "name": "Will Whitfoot",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Will_Whitfoot",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-20659c08786786",
+    "data": {
+      "name": "Willie Banks",
+      "gender": "M",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Willie_Banks",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-529ccd617553eb",
+    "data": {
+      "name": "Mrs Maggot",
+      "gender": "F",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Mrs_Maggot",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "tg-fff5fb92a1229d"
+      ],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-48f6667f576c15",
+    "data": {
+      "name": "Widow Rumble",
+      "gender": "F",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Widow_Rumble",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c580f85fc977cb",
+    "data": {
+      "name": "Sméagol’s grandmother",
+      "gender": "F",
+      "race": "Hobbit",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Sm%C3%A9agol%27s_grandmother",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b7776488055971",
+    "data": {
+      "name": "Treebeard",
+      "gender": "M",
+      "race": "Ent",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Treebeard",
+      "sourceStatus": "secondary",
+      "notes": "Fimbrethil was his Entwife."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-89224c11f208b5",
+    "data": {
+      "name": "Quickbeam",
+      "gender": "M",
+      "race": "Ent",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Quickbeam",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-88f3d9b97429ec",
+    "data": {
+      "name": "Leaflock",
+      "gender": "M",
+      "race": "Ent",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Leaflock",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a9f10c10ce3353",
+    "data": {
+      "name": "Skinbark",
+      "gender": "M",
+      "race": "Ent",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Skinbark",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-e66197fabd246e",
+    "data": {
+      "name": "Beechbone",
+      "gender": "M",
+      "race": "Ent",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Beechbone",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-6abbd7b81403c8",
+    "data": {
+      "name": "Fimbrethil",
+      "gender": "F",
+      "race": "Ent",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Fimbrethil",
+      "sourceStatus": "secondary",
+      "notes": "Entwife of Treebeard."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-5561a5e7519175",
+    "data": {
+      "name": "Azog",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Azog",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-25170760ecdc6f"
+      ]
+    }
+  },
+  {
+    "id": "tg-25170760ecdc6f",
+    "data": {
+      "name": "Bolg",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bolg",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-5561a5e7519175"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-468fcfdaa8cecc",
+    "data": {
+      "name": "Gorbag",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gorbag",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-0c6fa1a6cf77b6",
+    "data": {
+      "name": "Grishnákh",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Grishn%C3%A1kh",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a57c73cd3ee2a0",
+    "data": {
+      "name": "Lagduf",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Lagduf",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-7a4b5a42e75e01",
+    "data": {
+      "name": "Lugdush",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Lugdush",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a5e6efb9f10e4b",
+    "data": {
+      "name": "Mauhúr",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Mauh%C3%BAr",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-fa8a343b91677b",
+    "data": {
+      "name": "Muzgash",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Muzgash",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-3343b9d21ef585",
+    "data": {
+      "name": "Radbug",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Radbug",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-2f450a29119cab",
+    "data": {
+      "name": "Shagrat",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Shagrat",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-989a881d3cf2bb",
+    "data": {
+      "name": "Ufthak",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ufthak",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-66ce6e43c93d66",
+    "data": {
+      "name": "Uglúk",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ugl%C3%BAk",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-1e4ecd4432be98",
+    "data": {
+      "name": "Balcmeg",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Balcmeg",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-6fb8bdfc87bfde",
+    "data": {
+      "name": "Boldog",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Boldog",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c60703e3e2060c",
+    "data": {
+      "name": "Golfimbul",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Golfimbul",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a2f0494ef229d4",
+    "data": {
+      "name": "Gorgol",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gorgol",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-e68e9ba5129cce",
+    "data": {
+      "name": "Great Goblin",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Great_Goblin",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b5245f210371a7",
+    "data": {
+      "name": "Lug",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Lug",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-3ff2de1ddd55d6",
+    "data": {
+      "name": "Naglur-Danlo",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Naglur-Danlo",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4795ddb1d207c6",
+    "data": {
+      "name": "Orcobal",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Orcobal",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-1e61fbcd87cbd7",
+    "data": {
+      "name": "Othrod",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Othrod",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-bd44715f10ae0a",
+    "data": {
+      "name": "Shagram",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Shagram",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-8e2b5400cd816b",
+    "data": {
+      "name": "Snaga (orc of Isengard)",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Snaga_%28orc_of_Isengard%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-fc644a90a37d0e",
+    "data": {
+      "name": "Snaga (orc of Mordor)",
+      "gender": "M",
+      "race": "Orc",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Snaga_%28orc_of_Mordor%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-cd7caec2334716",
+    "data": {
+      "name": "Gothmog (Lieutenant of Morgul)",
+      "gender": null,
+      "race": null,
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gothmog_%28Lieutenant_of_Morgul%29",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-a06fb52d7e8c18",
+    "data": {
+      "name": "Glaurung",
+      "gender": "M",
+      "race": "Dragon",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Glaurung",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-206240cf3bc4ce",
+    "data": {
+      "name": "Ancalagon",
+      "gender": "M",
+      "race": "Dragon",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ancalagon",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-91fec12b1ed46d",
+    "data": {
+      "name": "Smaug",
+      "gender": "M",
+      "race": "Dragon",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Smaug",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-4605be60d3b24f",
+    "data": {
+      "name": "Scatha",
+      "gender": "M",
+      "race": "Dragon",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Scatha",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-406b9fda5d7b61",
+    "data": {
+      "name": "Thorondor",
+      "gender": "M",
+      "race": "Great Eagle",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Thorondor",
+      "sourceStatus": "secondary",
+      "notes": "Ancestor of Gwaihir and Landroval."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-f62309081a2f03",
+    "data": {
+      "name": "Gwaihir",
+      "gender": "M",
+      "race": "Great Eagle",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Gwaihir",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Landroval; descendant of Thorondor through unknown generations."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-de5d2ceb5ae695",
+    "data": {
+      "name": "Landroval",
+      "gender": "M",
+      "race": "Great Eagle",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Landroval",
+      "sourceStatus": "secondary",
+      "notes": "Brother of Gwaihir; descendant of Thorondor through unknown generations."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-cdaf93972d18a0",
+    "data": {
+      "name": "Meneldor",
+      "gender": "M",
+      "race": "Great Eagle",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Meneldor",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-805989711101b2",
+    "data": {
+      "name": "Roäc",
+      "gender": "M",
+      "race": "Raven",
+      "birth": "T.A. 2788",
+      "death": "After T.A. 2941",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ro%C3%A4c",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-32ec08ef28a9ea"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-32ec08ef28a9ea",
+    "data": {
+      "name": "Carc",
+      "gender": "M",
+      "race": "Raven",
+      "birth": null,
+      "death": "Between T.A. 2788 and 2941",
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Carc",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-805989711101b2"
+      ]
+    }
+  },
+  {
+    "id": "tg-441dbe37321596",
+    "data": {
+      "name": "Ilúvatar",
+      "gender": "M",
+      "race": "Ainu",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Il%C3%BAvatar",
+      "sourceStatus": "secondary",
+      "notes": "Eru Ilúvatar; creator, not a biological parent of the Ainur."
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-845c3294f2d5d6",
+    "data": {
+      "name": "Tom Bombadil",
+      "gender": "M",
+      "race": null,
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Tom_Bombadil",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "tg-56af35972f1d11"
+      ],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-56af35972f1d11",
+    "data": {
+      "name": "Goldberry",
+      "gender": "F",
+      "race": null,
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Goldberry",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [
+        "tg-845c3294f2d5d6"
+      ],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c2c36d8e1eee4f",
+    "data": {
+      "name": "Ungoliant",
+      "gender": "F",
+      "race": "Spider",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Ungoliant",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "tg-64985b84f5f96e"
+      ]
+    }
+  },
+  {
+    "id": "tg-64985b84f5f96e",
+    "data": {
+      "name": "Shelob",
+      "gender": "F",
+      "race": "Spider",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Shelob",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [
+        "tg-c2c36d8e1eee4f"
+      ],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-d81ca3c764ea33",
+    "data": {
+      "name": "Huan",
+      "gender": "M",
+      "race": "Hound",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Huan",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-d87da51c881e40",
+    "data": {
+      "name": "Carcharoth",
+      "gender": "M",
+      "race": "Werewolf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Carcharoth",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-ad3afa04459118",
+    "data": {
+      "name": "Draugluin",
+      "gender": "M",
+      "race": "Werewolf",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Draugluin",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-2d310276691b9a",
+    "data": {
+      "name": "Thuringwethil",
+      "gender": "F",
+      "race": null,
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Thuringwethil",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-190eb3ebae2b41",
+    "data": {
+      "name": "William",
+      "gender": "M",
+      "race": "Troll",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/William%2C_Tom%2C_and_Bert",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-81f3bf42a93cf1",
+    "data": {
+      "name": "Tom",
+      "gender": "M",
+      "race": "Troll",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/William%2C_Tom%2C_and_Bert",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-2e3023678e5977",
+    "data": {
+      "name": "Bert",
+      "gender": "M",
+      "race": "Troll",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/William%2C_Tom%2C_and_Bert",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-70f0ce02c6cdb1",
+    "data": {
+      "name": "Nahar",
+      "gender": "M",
+      "race": "Horse",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Nahar",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-c0c61f8bbe3f24",
+    "data": {
+      "name": "Rochallor",
+      "gender": "M",
+      "race": "Horse",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Rochallor",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-07bbec923b097b",
+    "data": {
+      "name": "Shadowfax",
+      "gender": "M",
+      "race": "Horse",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Shadowfax",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-e51783b4d7688f",
+    "data": {
+      "name": "Bill the Pony",
+      "gender": "M",
+      "race": "Pony",
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Bill",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-f207dad65c011c",
+    "data": {
+      "name": "Old Man Willow",
+      "gender": "M",
+      "race": null,
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Old_Man_Willow",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
+  },
+  {
+    "id": "tg-b2933051825f76",
+    "data": {
+      "name": "Watcher in the Water",
+      "gender": null,
+      "race": null,
+      "birth": null,
+      "death": null,
+      "tolkienGateway": "https://tolkiengateway.net/wiki/Watcher_in_the_Water",
+      "sourceStatus": "secondary"
+    },
+    "rels": {
+      "parents": [],
+      "spouses": [],
+      "children": []
+    }
   }
 ]
