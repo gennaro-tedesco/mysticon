@@ -16,6 +16,26 @@
   --text-dim: var(--ink-muted);
   --bg-surface-2: color-mix(in srgb, var(--bg-surface) 70%, var(--bg-canvas));
   --nav-h: 68px;
+
+  /* Genealogy page */
+  --g-control-h: 42px;
+  --g-control-w: 340px;
+  --g-gap: 16px;
+  --g-radius: 12px;
+  --g-pad-inline: clamp(16px, 4vw, 48px);
+  --g-toolbar-top: 18px;
+  --g-toolbar-bottom: 14px;
+  --g-chart-gap: 18px;
+  --g-chart-offset: calc(var(--g-toolbar-top) + var(--g-control-h) + var(--g-toolbar-bottom) + var(--g-chart-gap));
+  --g-card-h: 76px;
+  --g-card-strip: 30px;
+  --g-card-pad-block: 12px;
+  --g-card-pad-inline: 16px;
+  --g-card-sub-size: 0.72rem;
+  --g-label-size: 0.68rem;
+  --g-value-size: 0.9rem;
+  --g-desc-size: 0.85rem;
+  --g-icon-size: 18px;
 }
 
 [data-theme="light"] {
