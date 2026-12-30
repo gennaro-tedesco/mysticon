@@ -1,0 +1,98 @@
+/* Tolkien genealogy page: toolbar, family-chart overrides, info drawer. */
+/* All values come from the --g-* tokens declared in style.css. */
+
+html, body.page-genealogy { overflow: hidden; overscroll-behavior: none; touch-action: none; }
+
+.genealogy-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: var(--g-gap); flex-wrap: nowrap;
+  padding: calc(var(--nav-h) + var(--g-toolbar-top)) var(--g-pad-inline) var(--g-toolbar-bottom);
+}
+
+.genealogy-search-wrap { position: relative; flex: 0 1 var(--g-control-w); min-width: 0; }
+.genealogy-search-wrap .collections-search { margin-bottom: 0; }
+
+.genealogy-select {
+  height: var(--g-control-h); flex: 0 1 var(--g-control-w); min-width: 0; max-width: 100%;
+  padding: 0 14px;
+  background: var(--bg-surface); color: var(--ink-primary);
+  border: 1px solid var(--border-hairline); border-radius: var(--g-radius);
+  font-family: 'Caudex', serif; font-size: 1.05rem; letter-spacing: 0.04em;
+  cursor: pointer; appearance: none; -webkit-appearance: none;
+}
+
+#FamilyChart {
+  width: 100%;
+  height: calc(100dvh - var(--nav-h) - var(--g-chart-offset));
+  touch-action: none; overscroll-behavior: contain;
+}
+
+.f3 { background: var(--bg-canvas); color: var(--ink-primary); font-family: 'Lexend', sans-serif; }
+
+.f3 .card.card-male .card-inner,
+.f3 .card.card-female .card-inner {
+  background: var(--bg-surface); color: var(--ink-primary); border: 1px solid var(--border-hairline);
+}
+.f3 .card .person-icon { display: none; }
+
+/* Connectors: family-chart hardcodes stroke #fff, invisible on the light canvas. */
+.f3 .links_view path.link {
+  stroke: color-mix(in srgb, var(--ink-muted) 80%, transparent);
+  stroke-width: 1.2;
+}
+.f3 .links_view path.link.link-spouse {
+  stroke-dasharray: 5 4;
+}
+
+.f3 .card-inner {
+  position: relative; overflow: hidden;
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  height: var(--g-card-h);
+  padding: var(--g-card-pad-block) calc(var(--g-card-strip) + var(--g-card-pad-inline)) var(--g-card-pad-block) var(--g-card-pad-inline);
+}
+.f3 .card-label {
+  display: block; flex: 1 1 auto; min-width: 0; max-width: 100%;
+  text-align: center; line-height: 1.45;
+}
+
+.genealogy-card-name { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.genealogy-card-sub {
+  display: block; margin-top: 4px; text-align: center;
+  font-size: var(--g-card-sub-size); color: var(--ink-muted); font-weight: 300;
+}
+
+.genealogy-info-btn {
+  position: absolute; right: 0; top: 0; bottom: 0; width: var(--g-card-strip);
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--accent); border: none; padding: 0; cursor: pointer; color: var(--bg-canvas);
+}
+.genealogy-info-btn:hover { background: color-mix(in srgb, var(--accent) 78%, var(--bg-canvas)); }
+.genealogy-info-btn svg { width: var(--g-icon-size); height: var(--g-icon-size); }
+
+.info-body {
+  padding: 56px 36px 36px; overflow-y: auto; flex: 1;
+  display: flex; flex-direction: column;
+}
+.info-row { display: flex; flex-direction: column; gap: 2px; margin-bottom: 18px; min-width: 0; }
+.info-label {
+  font-family: 'Lexend', sans-serif; font-size: var(--g-label-size); font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted);
+}
+.info-value {
+  font-family: 'Lexend', sans-serif; font-size: var(--g-value-size); font-weight: 300;
+  line-height: 1.6; color: var(--ink-primary); overflow-wrap: anywhere;
+}
+.info-value a { color: var(--accent); }
+.info-table {
+  display: grid; grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 20px; row-gap: 4px; align-items: start; margin-bottom: 20px;
+}
+.info-desc {
+  font-family: 'Lexend', sans-serif; font-size: var(--g-desc-size); font-weight: 300;
+  line-height: 1.7; color: var(--ink-primary); overflow-wrap: anywhere; margin-bottom: 20px;
+}
+
+@media (max-width: 640px) {
+  .genealogy-toolbar { flex-wrap: wrap; }
+  .genealogy-search-wrap, .genealogy-select { flex-basis: 100%; }
+}
