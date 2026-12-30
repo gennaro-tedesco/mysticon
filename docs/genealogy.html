@@ -46,7 +46,15 @@
       </div>
       <div class="entry-dropdown" id="search-results" hidden></div>
     </div>
-    <select class="genealogy-select" id="tree-select" aria-label="Family tree"></select>
+    <div class="genealogy-tree-wrap">
+      <button type="button" class="genealogy-select" id="tree-select" aria-haspopup="listbox"
+        aria-expanded="false" aria-label="Family tree">
+        <span class="genealogy-select-label" id="tree-select-label">All families</span>
+        <i data-lucide="chevron-down" aria-hidden="true"></i>
+      </button>
+      <div class="entry-dropdown genealogy-tree-dropdown" id="tree-dropdown" role="listbox"
+        aria-labelledby="tree-select" hidden></div>
+    </div>
   </div>
 
   <main id="FamilyChart" class="f3"></main>

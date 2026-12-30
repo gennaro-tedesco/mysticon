@@ -22,6 +22,8 @@ const chartEl = document.querySelector('#FamilyChart');
 const searchInput = document.querySelector('#genealogy-search');
 const resultsBox = document.querySelector('#search-results');
 const treeSelect = document.querySelector('#tree-select');
+const treeSelectLabel = document.querySelector('#tree-select-label');
+const treeDropdown = document.querySelector('#tree-dropdown');
 const infoDrawer = document.querySelector('#info-drawer');
 const infoOverlay = document.querySelector('#info-overlay');
 const infoContent = document.querySelector('#info-content');
@@ -194,7 +196,7 @@ function renderTree(tree, focalIdOverride) {
   });
 
   chart.updateMainId(mainId);
-  chart.updateTree({ initial: true });
+  chart.updateTree({ initial: false, tree_position: 'main_to_middle' });
   decorateLinks();
 }
 
@@ -224,14 +226,53 @@ function treeContains(tree, personId) {
   return sliceFor(tree).data.some((entry) => entry.id === personId);
 }
 
+let selectedTreeKey = DEFAULT_TREE.key;
+let activeTreeIndex = 0;
+
+function treeByKey(key) {
+  return allTrees.find((tree) => tree.key === key) || DEFAULT_TREE;
+}
+
+function markSelectedTree() {
+  for (const option of treeDropdown.children) {
+    option.setAttribute('aria-selected', String(option.dataset.key === selectedTreeKey));
+  }
+}
+
+function setTree(key, focalId) {
+  const tree = treeByKey(key);
+  selectedTreeKey = tree.key;
+  treeSelectLabel.textContent = tree.label;
+  markSelectedTree();
+  renderTree(tree, focalId);
+}
+
+function setActiveTree(index) {
+  const options = [...treeDropdown.children];
+  if (!options.length) return;
+  activeTreeIndex = (index + options.length) % options.length;
+  options.forEach((option, i) => option.classList.toggle('is-active', i === activeTreeIndex));
+  options[activeTreeIndex].scrollIntoView({ block: 'nearest' });
+}
+
+function openTreeMenu() {
+  treeDropdown.hidden = false;
+  treeSelect.setAttribute('aria-expanded', 'true');
+  setActiveTree([...treeDropdown.children].findIndex((option) => option.dataset.key === selectedTreeKey));
+}
+
+function closeTreeMenu() {
+  treeDropdown.hidden = true;
+  treeSelect.setAttribute('aria-expanded', 'false');
+}
+
 function selectPerson(person) {
   resultsBox.hidden = true;
   const tree = allTrees.find((candidate) => treeContains(candidate, person.id));
   if (!tree) return;
 
-  if (treeSelect.value !== tree.key) {
-    treeSelect.value = tree.key;
-    renderTree(tree, person.id);
+  if (selectedTreeKey !== tree.key) {
+    setTree(tree.key, person.id);
     return;
   }
   chart.updateMainId(person.id);
@@ -287,9 +328,8 @@ function openInfo(person) {
 
   let link = '';
   if (data.tolkienGateway) {
-    link = '<div class="info-row"><span class="info-label">Tolkien Gateway</span>'
-      + '<span class="info-value"><a href="' + data.tolkienGateway
-      + '" target="_blank" rel="noopener">' + data.tolkienGateway + '</a></span></div>';
+    link = '<div class="info-row"><a class="info-label info-link" href="' + data.tolkienGateway
+      + '" target="_blank" rel="noopener">Tolkien Gateway</a></div>';
   }
 
   infoContent.innerHTML = '<h2 class="drawer-title" id="info-heading-el">' + data.name + '</h2>'
@@ -326,6 +366,7 @@ infoOverlay.addEventListener('click', closeInfo);
 
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') {
+    closeTreeMenu();
     closeInfo();
     return;
   }
@@ -360,13 +401,49 @@ componentTrees.push(...buildComponentTrees(all));
 allTrees.push(...componentTrees);
 
 for (const tree of allTrees) {
-  const option = document.createElement('option');
-  option.value = tree.key;
+  const option = document.createElement('button');
+  option.type = 'button';
+  option.className = 'entry-option genealogy-tree-option';
+  option.dataset.key = tree.key;
+  option.setAttribute('role', 'option');
+  option.setAttribute('aria-selected', String(tree.key === selectedTreeKey));
   option.textContent = tree.label;
-  treeSelect.appendChild(option);
+  treeDropdown.appendChild(option);
 }
-treeSelect.addEventListener('change', () => {
-  renderTree(allTrees.find((tree) => tree.key === treeSelect.value) || DEFAULT_TREE);
+markSelectedTree();
+
+treeSelect.addEventListener('click', () => {
+  if (treeDropdown.hidden) openTreeMenu();
+  else closeTreeMenu();
+});
+
+treeDropdown.addEventListener('click', (event) => {
+  const option = event.target.closest('.genealogy-tree-option');
+  if (!option) return;
+  setTree(option.dataset.key);
+  closeTreeMenu();
+  treeSelect.focus();
+});
+
+treeSelect.addEventListener('keydown', (event) => {
+  const keys = ['ArrowDown', 'ArrowUp', 'Home', 'End', 'Enter', ' '];
+  if (!keys.includes(event.key)) return;
+  event.preventDefault();
+  if (treeDropdown.hidden) openTreeMenu();
+  if (event.key === 'ArrowDown') setActiveTree(activeTreeIndex + 1);
+  else if (event.key === 'ArrowUp') setActiveTree(activeTreeIndex - 1);
+  else if (event.key === 'Home') setActiveTree(0);
+  else if (event.key === 'End') setActiveTree(treeDropdown.children.length - 1);
+  else {
+    const option = treeDropdown.children[activeTreeIndex];
+    if (!option) return;
+    setTree(option.dataset.key);
+    closeTreeMenu();
+  }
+});
+
+document.addEventListener('pointerdown', (event) => {
+  if (!treeDropdown.hidden && !treeSelect.parentElement.contains(event.target)) closeTreeMenu();
 });
 
 renderTree(DEFAULT_TREE);

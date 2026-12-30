@@ -12,13 +12,32 @@ html, body.page-genealogy { overflow: hidden; overscroll-behavior: none; touch-a
 .genealogy-search-wrap { position: relative; flex: 0 1 var(--g-control-w); min-width: 0; }
 .genealogy-search-wrap .collections-search { margin-bottom: 0; }
 
+.genealogy-tree-wrap { position: relative; flex: 0 1 var(--g-control-w); min-width: 0; }
+
 .genealogy-select {
-  height: var(--g-control-h); flex: 0 1 var(--g-control-w); min-width: 0; max-width: 100%;
+  width: 100%; height: var(--g-control-h);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
   padding: 0 14px;
   background: var(--bg-surface); color: var(--ink-primary);
   border: 1px solid var(--border-hairline); border-radius: var(--g-radius);
   font-family: 'Caudex', serif; font-size: 1.05rem; letter-spacing: 0.04em;
-  cursor: pointer; appearance: none; -webkit-appearance: none;
+  text-align: left; cursor: pointer;
+}
+.genealogy-select:hover,
+.genealogy-select[aria-expanded="true"] {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border-hairline));
+}
+.genealogy-select-label {
+  min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+}
+.genealogy-select svg { width: var(--g-icon-size); height: var(--g-icon-size); flex: none; color: var(--ink-muted); }
+
+.genealogy-tree-dropdown { max-height: 300px; }
+.genealogy-tree-option { overflow-wrap: anywhere; }
+.genealogy-tree-option[aria-selected="true"] { color: var(--accent); }
+.genealogy-tree-option.is-active {
+  color: var(--ink-primary);
+  background: color-mix(in srgb, var(--accent) 15%, transparent);
 }
 
 #FamilyChart {
@@ -83,6 +102,9 @@ html, body.page-genealogy { overflow: hidden; overscroll-behavior: none; touch-a
   line-height: 1.6; color: var(--ink-primary); overflow-wrap: anywhere;
 }
 .info-value a { color: var(--accent); }
+.info-link { color: var(--accent); text-decoration: none; align-self: flex-start; }
+.info-link:hover,
+.info-link:focus-visible { text-decoration: underline; }
 .info-table {
   display: grid; grid-template-columns: auto minmax(0, 1fr);
   column-gap: 20px; row-gap: 4px; align-items: start; margin-bottom: 20px;
@@ -94,5 +116,5 @@ html, body.page-genealogy { overflow: hidden; overscroll-behavior: none; touch-a
 
 @media (max-width: 640px) {
   .genealogy-toolbar { flex-wrap: wrap; }
-  .genealogy-search-wrap, .genealogy-select { flex-basis: 100%; }
+  .genealogy-search-wrap, .genealogy-tree-wrap { flex-basis: 100%; }
 }
