@@ -114,6 +114,7 @@ html, body.page-genealogy { overflow: hidden; overscroll-behavior: none; touch-a
 .info-desc {
   font-family: 'Lexend', sans-serif; font-size: var(--g-desc-size); font-weight: 300;
   line-height: 1.7; color: var(--ink-primary); overflow-wrap: anywhere; margin-bottom: 20px;
+  white-space: pre-line;
 }
 
 @media (max-width: 640px) {

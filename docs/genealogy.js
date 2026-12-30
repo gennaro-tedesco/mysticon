@@ -5,6 +5,14 @@ const f3 = window.f3;
 
 const GENDER_SYMBOL = { M: '\u2642', F: '\u2640' };
 const INFO_CHEVRON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>';
+const DICTIONARY_BASE = 'https://raw.githubusercontent.com/gennaro-tedesco/mysticon/master';
+const DICTIONARY_SOURCES = [
+  'tolkien/characters.stardict',
+  'tolkien/disambiguation.stardict',
+  'tolkien/locations.stardict',
+  'tolkien/races.stardict',
+  'tolkien/trivia.stardict',
+];
 
 const DEFAULT_TREE = { key: 'default', focalName: 'Aragorn', ancestors: 4, descendants: 99, label: 'All families' };
 const componentTrees = [];
@@ -18,6 +26,8 @@ const byName = new Map();
 const sliceCache = new Map();
 const descCache = new Map();
 const descRequests = new Map();
+const aliasesByPerson = new Map();
+let dictionaryEntriesPromise = null;
 let chart = null;
 let infoToken = 0;
 
@@ -295,8 +305,10 @@ function renderTree(tree, focalIdOverride) {
   decorateLinks();
 }
 
-function matches(person, query) {
-  return normalize(person.data.name).startsWith(query);
+function matchesSearchName(name, query) {
+  const lowered = normalize(name);
+  return lowered.startsWith(query)
+    || lowered.split(/[^\p{L}\p{N}]+/u).some((word) => word.startsWith(query));
 }
 
 searchInput.addEventListener('input', () => {
@@ -304,12 +316,24 @@ searchInput.addEventListener('input', () => {
   resultsBox.innerHTML = '';
   if (!query) { resultsBox.hidden = true; return; }
 
-  const hits = [...byName.values()].filter((person) => matches(person, query)).slice(0, 20);
-  for (const person of hits) {
+  const hits = [...byName.values()].map((person) => {
+    if (matchesSearchName(person.data.name, query)) return { person, alias: null };
+    const alias = (aliasesByPerson.get(person.id) || [])
+      .find((name) => matchesSearchName(name, query));
+    return alias ? { person, alias } : null;
+  }).filter(Boolean).sort((a, b) => Number(Boolean(a.alias)) - Number(Boolean(b.alias))).slice(0, 20);
+
+  for (const { person, alias } of hits) {
     const option = document.createElement('button');
     option.type = 'button';
     option.className = 'entry-option';
     option.textContent = person.data.name;
+    if (alias) {
+      const aliasLabel = document.createElement('span');
+      aliasLabel.className = 'entry-option-alias';
+      aliasLabel.textContent = ' \u00b7 ' + alias;
+      option.appendChild(aliasLabel);
+    }
     option.addEventListener('click', () => selectPerson(person));
     resultsBox.appendChild(option);
   }
@@ -384,20 +408,73 @@ function selectPerson(person) {
   renderTree(component, person.id);
 }
 
+function loadDictionaryEntries() {
+  if (!dictionaryEntriesPromise) {
+    dictionaryEntriesPromise = Promise.all(DICTIONARY_SOURCES.map(async (path) => {
+      const response = await fetch(`${DICTIONARY_BASE}/${path}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return { path, text: await response.text() };
+    })).then((sources) => sources.flatMap(({ path, text }) => text.split(/\r?\n/).flatMap((line) => {
+      const tab = line.indexOf('\t');
+      if (tab < 0) return [];
+      const names = line.slice(0, tab).split('|');
+      return [{
+        path,
+        names,
+        search: names.map(normalize),
+        body: line.slice(tab + 1),
+      }];
+    }))).catch(() => []);
+  }
+  return dictionaryEntriesPromise;
+}
+
+function findDictionaryEntry(entries, name) {
+  const target = normalize(name);
+  const matches = entries.filter((entry) => entry.search.includes(target));
+  if (!matches.length) return null;
+  const isCharacters = (entry) => entry.path.endsWith('/characters.stardict');
+  const isDisambiguation = (entry) => entry.path.endsWith('/disambiguation.stardict');
+  return matches.find((entry) => entry.search[0] === target && isCharacters(entry))
+    || matches.find((entry) => isCharacters(entry))
+    || matches.find((entry) => entry.search[0] === target && !isDisambiguation(entry))
+    || matches.find((entry) => !isDisambiguation(entry))
+    || matches[0];
+}
+
+function dictionaryBodyToText(body) {
+  const holder = document.createElement('div');
+  holder.innerHTML = body
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(td|th)>/gi, ' ')
+    .replace(/<\/(li|tr|p)>/gi, '\n');
+  return holder.textContent.replace(/[ \t]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim();
+}
+
 async function loadDescription(person) {
   let text = '';
   try {
-    const title = decodeURIComponent(person.data.tolkienGateway.split('/wiki/')[1] || '');
-    const api = 'https://tolkiengateway.net/w/api.php?action=query&prop=extracts&explaintext=1'
-      + '&exintro=1&format=json&origin=*&titles=' + encodeURIComponent(title);
-    const json = await fetch(api).then((response) => response.json());
-    const page = Object.values(json.query.pages)[0] || {};
-    const paragraph = (page.extract || '').split('\n\n')
-      .map((part) => part.replace(/\s+/g, ' ').trim())
-      .find((part) => part.length > 40);
-    text = paragraph ? paragraph.replace(/\[\d+\]/g, '') : '';
+    const entries = await loadDictionaryEntries();
+    const entry = findDictionaryEntry(entries, person.data.name);
+    if (entry) text = dictionaryBodyToText(entry.body);
   } catch {
-    return '';
+    text = '';
+  }
+
+  if (!text) {
+    try {
+      const title = decodeURIComponent(person.data.tolkienGateway.split('/wiki/')[1] || '');
+      const api = 'https://tolkiengateway.net/w/api.php?action=query&prop=extracts&explaintext=1'
+        + '&exintro=1&format=json&origin=*&titles=' + encodeURIComponent(title);
+      const json = await fetch(api).then((response) => response.json());
+      const page = Object.values(json.query.pages)[0] || {};
+      const paragraph = (page.extract || '').split('\n\n')
+        .map((part) => part.replace(/\s+/g, ' ').trim())
+        .find((part) => part.length > 40);
+      text = paragraph ? paragraph.replace(/\[\d+\]/g, '') : '';
+    } catch {
+      text = '';
+    }
   }
   descCache.set(person.id, text);
   return text;
@@ -495,10 +572,18 @@ chartEl.addEventListener('click', (event) => {
   openInfo(byId.get(button.dataset.info));
 }, true);
 
-const all = await fetch('./tolkien_genealogy.json').then((response) => response.json());
+const [all, dictionaryEntries] = await Promise.all([
+  fetch('./tolkien_genealogy.json').then((response) => response.json()),
+  loadDictionaryEntries(),
+]);
 for (const person of all) {
   byId.set(person.id, person);
   byName.set(person.data.name, person);
+  const entry = findDictionaryEntry(dictionaryEntries, person.data.name);
+  if (!entry) continue;
+  const ownName = normalize(person.data.name);
+  const aliases = entry.names.filter((name) => normalize(name) !== ownName);
+  if (aliases.length) aliasesByPerson.set(person.id, aliases);
 }
 
 componentTrees.push(...buildComponentTrees(all));

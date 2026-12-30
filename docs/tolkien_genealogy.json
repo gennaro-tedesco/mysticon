@@ -2030,7 +2030,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-565893700c1fc9"
       ],
@@ -5959,7 +5961,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-a089909d033d36"
       ],
@@ -11240,7 +11244,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-4c4b61e4479f95"
       ],
@@ -11620,7 +11626,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-34180c96c9fc95"
       ],
@@ -11695,7 +11703,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-a0124de7eed3bb"
       ],
@@ -12023,7 +12033,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [],
       "children": []
     }
@@ -12662,7 +12674,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-96dfa8e113d745"
       ],
@@ -12709,7 +12723,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [],
       "children": []
     }
@@ -13316,7 +13332,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-a62ab8fbdf72d5"
       ],
@@ -15998,7 +16016,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-489fd650993e6b"
       ],
@@ -16297,7 +16317,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [],
       "children": []
     }
@@ -16368,7 +16390,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-c285d59bc0b12c"
       ],
@@ -16490,7 +16514,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-a3ed453c35f266"
       ],
@@ -16658,7 +16684,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-077b32ecebfbc2"
       ],
@@ -16844,7 +16872,9 @@
       ]
     },
     "rels": {
-      "parents": [],
+      "parents": [
+        "tg-441dbe37321596"
+      ],
       "spouses": [
         "tg-dad215c7ea3a5e"
       ],
@@ -21019,12 +21049,28 @@
       "death": null,
       "tolkienGateway": "https://tolkiengateway.net/wiki/Il%C3%BAvatar",
       "sourceStatus": "secondary",
-      "notes": "Eru Ilúvatar; creator, not a biological parent of the Ainur."
+      "notes": "Eru Ilúvatar; creator of the Ainur and symbolic parent of the Valar in this chart."
     },
     "rels": {
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [
+        "tg-dad215c7ea3a5e",
+        "tg-4c4b61e4479f95",
+        "tg-a089909d033d36",
+        "tg-c285d59bc0b12c",
+        "tg-a3ed453c35f266",
+        "tg-b4430abb0b7c0a",
+        "tg-489fd650993e6b",
+        "tg-821a9a18d6a018",
+        "tg-077b32ecebfbc2",
+        "tg-96dfa8e113d745",
+        "tg-d9a543210ec401",
+        "tg-34180c96c9fc95",
+        "tg-a0124de7eed3bb",
+        "tg-a62ab8fbdf72d5",
+        "tg-565893700c1fc9"
+      ]
     }
   },
   {
