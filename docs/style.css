@@ -25,7 +25,8 @@
   --g-pad-inline: clamp(16px, 4vw, 48px);
   --g-toolbar-top: 18px;
   --g-toolbar-bottom: 14px;
-  --g-chart-offset: 92px;
+  --g-chart-gap: 18px;
+  --g-chart-offset: calc(var(--g-toolbar-top) + var(--g-control-h) + var(--g-toolbar-bottom) + var(--g-chart-gap));
   --g-card-h: 76px;
   --g-card-strip: 30px;
   --g-card-pad-block: 12px;

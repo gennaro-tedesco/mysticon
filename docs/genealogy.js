@@ -8,12 +8,15 @@ const INFO_CHEVRON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24
 
 const DEFAULT_TREE = { key: 'default', focalName: 'Aragorn', ancestors: 4, descendants: 99, label: 'All families' };
 const componentTrees = [];
+const allTrees = [DEFAULT_TREE];
 
 const byId = new Map();
 const byName = new Map();
 const sliceCache = new Map();
 const descCache = new Map();
+const descRequests = new Map();
 let chart = null;
+let infoToken = 0;
 
 const chartEl = document.querySelector('#FamilyChart');
 const searchInput = document.querySelector('#genealogy-search');
@@ -144,8 +147,9 @@ function decorateLinks() {
   }
 }
 
-function renderTree(tree) {
+function renderTree(tree, focalIdOverride) {
   const { data, focalId } = sliceFor(tree);
+  const mainId = focalIdOverride || focalId;
   chartEl.innerHTML = '';
 
   chart = f3.createChart('#FamilyChart', data)
@@ -189,10 +193,9 @@ function renderTree(tree) {
     label.parentElement.appendChild(button);
   });
 
-  chart.updateMainId(focalId);
+  chart.updateMainId(mainId);
   chart.updateTree({ initial: true });
   decorateLinks();
-  lucide.createIcons();
 }
 
 function matches(person, query) {
@@ -223,22 +226,20 @@ function treeContains(tree, personId) {
 
 function selectPerson(person) {
   resultsBox.hidden = true;
-  const trees = [DEFAULT_TREE, ...componentTrees];
-  const tree = trees.find((candidate) => treeContains(candidate, person.id));
+  const tree = allTrees.find((candidate) => treeContains(candidate, person.id));
   if (!tree) return;
 
   if (treeSelect.value !== tree.key) {
     treeSelect.value = tree.key;
-    renderTree(tree);
+    renderTree(tree, person.id);
+    return;
   }
   chart.updateMainId(person.id);
   chart.updateTree({ tree_position: 'main_to_middle' });
   decorateLinks();
-  lucide.createIcons();
 }
 
-async function fetchDescription(person) {
-  if (descCache.has(person.id)) return descCache.get(person.id);
+async function loadDescription(person) {
   let text = '';
   try {
     const title = decodeURIComponent(person.data.tolkienGateway.split('/wiki/')[1] || '');
@@ -251,10 +252,20 @@ async function fetchDescription(person) {
       .find((part) => part.length > 40);
     text = paragraph ? paragraph.replace(/\[\d+\]/g, '') : '';
   } catch {
-    text = '';
+    return '';
   }
   descCache.set(person.id, text);
   return text;
+}
+
+function fetchDescription(person) {
+  if (descCache.has(person.id)) return Promise.resolve(descCache.get(person.id));
+  if (descRequests.has(person.id)) return descRequests.get(person.id);
+
+  const request = loadDescription(person);
+  descRequests.set(person.id, request);
+  request.finally(() => descRequests.delete(person.id));
+  return request;
 }
 
 function openInfo(person) {
@@ -284,6 +295,10 @@ function openInfo(person) {
   infoContent.innerHTML = '<h2 class="drawer-title" id="info-heading-el">' + data.name + '</h2>'
     + table + '<div class="info-desc" id="info-desc"></div>' + link;
 
+  const desc = infoContent.querySelector('#info-desc');
+  infoToken += 1;
+  const token = infoToken;
+
   infoOpener = document.activeElement;
   infoDrawer.removeAttribute('aria-hidden');
   infoDrawer.classList.add('open');
@@ -292,13 +307,14 @@ function openInfo(person) {
 
   if (!data.tolkienGateway) return;
   fetchDescription(person).then((description) => {
-    const desc = document.querySelector('#info-desc');
-    if (desc && description) desc.textContent = description;
+    if (!description || token !== infoToken) return;
+    desc.textContent = description;
   });
 }
 
 function closeInfo() {
   if (!infoDrawer.classList.contains('open')) return;
+  infoToken += 1;
   infoDrawer.setAttribute('aria-hidden', 'true');
   infoDrawer.classList.remove('open');
   infoOverlay.classList.remove('visible');
@@ -307,8 +323,15 @@ function closeInfo() {
 
 document.querySelector('#info-close').addEventListener('click', closeInfo);
 infoOverlay.addEventListener('click', closeInfo);
+
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') closeInfo();
+  if (event.key === 'Escape') {
+    closeInfo();
+    return;
+  }
+  if ((event.ctrlKey || event.metaKey) && ['+', '-', '=', '0', '_'].includes(event.key)) {
+    event.preventDefault();
+  }
 });
 
 window.addEventListener('wheel', (event) => {
@@ -319,9 +342,6 @@ window.addEventListener('gesturechange', (event) => event.preventDefault(), { ca
 window.addEventListener('touchmove', (event) => {
   if (event.touches.length > 1) event.preventDefault();
 }, { capture: true, passive: false });
-document.addEventListener('keydown', (event) => {
-  if ((event.ctrlKey || event.metaKey) && ['+', '-', '=', '0', '_'].includes(event.key)) event.preventDefault();
-});
 
 chartEl.addEventListener('click', (event) => {
   const button = event.target.closest('[data-info]');
@@ -337,17 +357,16 @@ for (const person of all) {
 }
 
 componentTrees.push(...buildComponentTrees(all));
+allTrees.push(...componentTrees);
 
-for (const tree of [DEFAULT_TREE, ...componentTrees]) {
+for (const tree of allTrees) {
   const option = document.createElement('option');
   option.value = tree.key;
   option.textContent = tree.label;
   treeSelect.appendChild(option);
 }
 treeSelect.addEventListener('change', () => {
-  const trees = [DEFAULT_TREE, ...componentTrees];
-  renderTree(trees.find((tree) => tree.key === treeSelect.value) || DEFAULT_TREE);
+  renderTree(allTrees.find((tree) => tree.key === treeSelect.value) || DEFAULT_TREE);
 });
 
 renderTree(DEFAULT_TREE);
-lucide.createIcons();
