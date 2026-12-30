@@ -74,6 +74,8 @@ html, body.page-genealogy { overflow: hidden; overscroll-behavior: none; touch-a
   text-align: center; line-height: 1.45;
 }
 
+.f3 .card-inner.genealogy-card-plain { padding-right: var(--g-card-pad-inline); }
+
 .genealogy-card-name { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .genealogy-card-sub {
   display: block; margin-top: 4px; text-align: center;

@@ -8,7 +8,10 @@ const INFO_CHEVRON = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24
 
 const DEFAULT_TREE = { key: 'default', focalName: 'Aragorn', ancestors: 4, descendants: 99, label: 'All families' };
 const componentTrees = [];
+const houseTrees = [];
 const allTrees = [DEFAULT_TREE];
+const houseByPerson = new Map();
+const componentByPerson = new Map();
 
 const byId = new Map();
 const byName = new Map();
@@ -128,17 +131,76 @@ function buildComponentTrees(people) {
     const focalId = members.reduce((best, id) => (
       adjacency.get(id).size > adjacency.get(best).size ? id : best
     ), members[0]);
-    const focal = byId.get(focalId);
-    const raw = focal.data.family || focal.data.people || '';
-    const house = raw.split(/[;,(]/)[0].replace(/^founded the /i, '').trim();
     trees.push({
       key: focalId,
       focalId,
       members: members.sort(),
-      label: house ? house + ' \u2014 ' + focal.data.name : focal.data.name,
     });
   }
   return trees.sort((a, b) => b.members.length - a.members.length);
+}
+
+const HOUSE_ALIASES = { 'Folk of Marach': 'House of Marach', Haladin: 'House of Haleth' };
+
+function familyNames(person) {
+  const raw = person.data.family || '';
+  const names = [];
+  const add = (name) => {
+    if (name && !names.includes(name)) names.push(name);
+  };
+
+  for (const match of raw.matchAll(/House of (?:the )?[A-Z\u00c0-\u00dd][\p{L}'\u2019-]*(?:\s+(?:of\s+)?[A-Z\u00c0-\u00dd][\p{L}'\u2019-]*)*/gu)) {
+    add(match[0].trim());
+  }
+  if (names.length) return names;
+
+  for (const part of raw.split(/[;,]/)) {
+    const name = part.trim()
+      .replace(/^(founded the|descended from the|descended from)\s+/i, '')
+      .replace(/\s+family$/i, '')
+      .trim();
+    if (!name) continue;
+    if (HOUSE_ALIASES[name]) {
+      add(HOUSE_ALIASES[name]);
+      continue;
+    }
+    const royal = name.match(/royal house of (.+)$/i);
+    if (royal) {
+      add('House of ' + royal[1].trim());
+      continue;
+    }
+    if (!name.includes(' ') && person.data.race === 'Hobbit') add(name);
+  }
+  return names;
+}
+
+function buildHouseTrees(people) {
+  const groups = new Map();
+  for (const person of people) {
+    for (const name of familyNames(person)) {
+      if (!groups.has(name)) groups.set(name, []);
+      groups.get(name).push(person);
+    }
+  }
+
+  const degree = (person) => (person.rels.parents || []).length
+    + (person.rels.spouses || []).length + (person.rels.children || []).length;
+  const houses = [];
+  for (const [name, members] of groups) {
+    const focal = members.reduce((best, person) => (degree(person) > degree(best) ? person : best), members[0]);
+    const tree = {
+      key: 'house:' + name,
+      focalId: focal.id,
+      members: members.map((m) => m.id).sort(),
+      label: name,
+    };
+    houses.push(tree);
+    for (const id of tree.members) {
+      if (!houseByPerson.has(id)) houseByPerson.set(id, []);
+      houseByPerson.get(id).push(tree);
+    }
+  }
+  return houses.sort((a, b) => a.label.localeCompare(b.label));
 }
 
 function decorateLinks() {
@@ -187,6 +249,10 @@ function renderTree(tree, focalIdOverride) {
       + data.name.replace(/"/g, '&quot;') + '">' + data.name + '</span>'
       + (sub ? '<span class="genealogy-card-sub">' + sub + '</span>' : '');
 
+    const placeholder = data.isPlaceholder === true;
+    label.parentElement.classList.toggle('genealogy-card-plain', placeholder);
+    if (placeholder) return;
+
     const button = document.createElement('button');
     button.className = 'genealogy-info-btn';
     button.dataset.info = datum.data.id;
@@ -220,11 +286,6 @@ searchInput.addEventListener('input', () => {
   }
   resultsBox.hidden = hits.length === 0;
 });
-
-function treeContains(tree, personId) {
-  if (tree.members) return tree.members.includes(personId);
-  return sliceFor(tree).data.some((entry) => entry.id === personId);
-}
 
 let selectedTreeKey = DEFAULT_TREE.key;
 let activeTreeIndex = 0;
@@ -268,16 +329,29 @@ function closeTreeMenu() {
 
 function selectPerson(person) {
   resultsBox.hidden = true;
-  const tree = allTrees.find((candidate) => treeContains(candidate, person.id));
-  if (!tree) return;
+  const order = familyNames(person);
+  const houses = houseByPerson.get(person.id) || [];
+  const house = [...houses].sort((a, b) => order.indexOf(b.label) - order.indexOf(a.label))[0];
 
-  if (selectedTreeKey !== tree.key) {
-    setTree(tree.key, person.id);
+  if (house) {
+    if (selectedTreeKey !== house.key) {
+      setTree(house.key, person.id);
+      return;
+    }
+    chart.updateMainId(person.id);
+    chart.updateTree({ tree_position: 'main_to_middle' });
+    decorateLinks();
     return;
   }
-  chart.updateMainId(person.id);
-  chart.updateTree({ tree_position: 'main_to_middle' });
-  decorateLinks();
+
+  const component = componentByPerson.get(person.id);
+  if (!component) return;
+  if (selectedTreeKey !== DEFAULT_TREE.key) {
+    selectedTreeKey = DEFAULT_TREE.key;
+    treeSelectLabel.textContent = DEFAULT_TREE.label;
+    markSelectedTree();
+  }
+  renderTree(component, person.id);
 }
 
 async function loadDescription(person) {
@@ -398,7 +472,12 @@ for (const person of all) {
 }
 
 componentTrees.push(...buildComponentTrees(all));
-allTrees.push(...componentTrees);
+for (const tree of componentTrees) {
+  for (const id of tree.members) componentByPerson.set(id, tree);
+}
+
+houseTrees.push(...buildHouseTrees(all));
+allTrees.push(...houseTrees);
 
 for (const tree of allTrees) {
   const option = document.createElement('button');
