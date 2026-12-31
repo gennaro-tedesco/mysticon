@@ -277,6 +277,9 @@ if (grid) (async () => {
   const dropdown = document.getElementById("entry-dropdown");
   const entryPanel = document.getElementById("entry-panel");
   const definition = document.getElementById("entry-definition");
+  const backBtn = document.getElementById("entry-back");
+  const activeTitle = document.getElementById("entry-active-title");
+  const hint = document.getElementById("entry-hint");
   let activeBook = null;
   let browserOpener = null;
   let entries = [];
@@ -284,8 +287,19 @@ if (grid) (async () => {
   let loadToken = 0;
   const entriesCache = new Map();
 
+  function updateHint() {
+    if (!hint) return;
+    hint.hidden = !(
+      activeBook &&
+      !entrySearch.value.trim() &&
+      entryPanel.hidden &&
+      dropdown.hidden
+    );
+  }
+
   function selectEntry(entry) {
     entryPanel.hidden = false;
+    updateHint();
     definition.innerHTML = `<h2></h2><div class="entry-body"></div>`;
     definition.querySelector("h2").textContent = entry.names[0];
     definition.querySelector(".entry-body").innerHTML = entry.body;
@@ -295,6 +309,7 @@ if (grid) (async () => {
   function showMatches() {
     if (!entries.length) {
       dropdown.hidden = true;
+      updateHint();
       return;
     }
     const query = entrySearch.value.trim().toLocaleLowerCase();
@@ -302,6 +317,7 @@ if (grid) (async () => {
       dropdown.hidden = true;
       dropdown.replaceChildren();
       entryPanel.hidden = true;
+      updateHint();
       return;
     }
     const matchesQuery = (searchName) =>
@@ -317,6 +333,7 @@ if (grid) (async () => {
     dropdown.replaceChildren();
     dropdown.hidden = false;
     entryPanel.hidden = true;
+    updateHint();
     const fragment = document.createDocumentFragment();
     currentFound.forEach(({ entry, primaryMatch, alias }, index) => {
       const option = document.createElement("button");
@@ -384,6 +401,10 @@ if (grid) (async () => {
     panel?.classList.remove("visible");
     art.classList.add("browsing");
     browser.classList.add("open");
+    document.body.classList.add("browser-open");
+    if (activeTitle) activeTitle.textContent = book.title;
+    if (hint) hint.textContent = `Type to search entries in ${book.title}.`;
+    updateHint();
     browser.setAttribute("aria-hidden", "false");
     entrySearch.focus();
     try {
@@ -424,6 +445,7 @@ if (grid) (async () => {
       if (token === loadToken && activeBook === book) {
         entryPanel.hidden = false;
         definition.textContent = "Entries could not be loaded.";
+        updateHint();
       }
     }
   }
@@ -436,6 +458,9 @@ if (grid) (async () => {
     dropdown.hidden = true;
     entryPanel.hidden = true;
     browser.classList.remove("open");
+    document.body.classList.remove("browser-open");
+    if (activeTitle) activeTitle.textContent = "";
+    updateHint();
     browser.setAttribute("aria-hidden", "true");
     art.classList.remove("browsing");
     const opener = browserOpener;
@@ -450,6 +475,7 @@ if (grid) (async () => {
   }
 
   entrySearch.addEventListener("input", showMatches);
+  backBtn?.addEventListener("click", () => closeBrowser());
   dropdown.addEventListener("click", (e) => {
     const option = e.target.closest(".entry-option");
     const entry = option && currentFound[Number(option.dataset.index)]?.entry;
