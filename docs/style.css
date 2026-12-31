@@ -732,6 +732,14 @@ body.page-collections {
   display: none;
 }
 
+/* The back/title bar is a mobile-only affordance; desktop exits via
+   tap-outside or Escape, as before. */
+@media (min-width: 641px) {
+  .entry-topbar {
+    display: none;
+  }
+}
+
 .entry-search-wrap {
   position: relative;
   margin-bottom: 16px;
