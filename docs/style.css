@@ -701,6 +701,16 @@ body.page-collections {
   height: 16px;
 }
 
+.entry-back:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.entry-back:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .entry-active-title {
   min-width: 0;
   overflow: hidden;
@@ -1056,6 +1066,7 @@ body.page-collections {
   .modal-close,
   .modal-download,
   .card-download,
+  .entry-back,
   .entry-option {
     min-width: 44px;
     min-height: 44px;
@@ -1187,6 +1198,12 @@ body.page-collections {
     padding: 16px 0;
     padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
     background: var(--bg-canvas);
+  }
+
+  /* No artwork to cross-fade to on mobile: don't leave a blank screen
+     for the desktop 0.35s open delay. */
+  .entry-browser.open {
+    transition-delay: 0s;
   }
 
   .card-grid {

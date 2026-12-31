@@ -282,6 +282,7 @@ if (grid) (async () => {
   const hint = document.getElementById("entry-hint");
   let activeBook = null;
   let browserOpener = null;
+  let savedScroll = 0;
   let entries = [];
   let currentFound = [];
   let loadToken = 0;
@@ -401,6 +402,9 @@ if (grid) (async () => {
     panel?.classList.remove("visible");
     art.classList.add("browsing");
     browser.classList.add("open");
+    if (!document.body.classList.contains("browser-open")) {
+      savedScroll = window.scrollY;
+    }
     document.body.classList.add("browser-open");
     if (activeTitle) activeTitle.textContent = book.title;
     if (hint) hint.textContent = `Type to search entries in ${book.title}.`;
@@ -457,20 +461,28 @@ if (grid) (async () => {
     currentFound = [];
     dropdown.hidden = true;
     entryPanel.hidden = true;
+    const opener = browserOpener;
+    browserOpener = null;
     browser.classList.remove("open");
     document.body.classList.remove("browser-open");
     if (activeTitle) activeTitle.textContent = "";
     updateHint();
+    // Move focus out before aria-hidden, or it can be blocked while a
+    // descendant (back button / search input) still holds focus.
+    if (!deferFocus) {
+      opener?.focus({ preventScroll: true });
+    } else if (browser.contains(document.activeElement)) {
+      document.activeElement.blur();
+    }
     browser.setAttribute("aria-hidden", "true");
     art.classList.remove("browsing");
-    const opener = browserOpener;
-    browserOpener = null;
+    // Hiding the panel clamped the scroll offset to 0 on short viewports
+    // where the list overflows; restore it now the panel is back.
+    requestAnimationFrame(() => window.scrollTo(0, savedScroll));
     if (deferFocus) {
       setTimeout(() => {
         if (document.activeElement === document.body) opener?.focus();
       }, 0);
-    } else {
-      opener?.focus();
     }
   }
 

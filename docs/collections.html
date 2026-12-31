@@ -58,11 +58,11 @@
           <div class="collections-search">
             <i data-lucide="search" aria-hidden="true"></i>
             <input type="search" id="entry-search" placeholder="search entry..." aria-label="Search entries"
-              autocomplete="off" spellcheck="false">
+              aria-describedby="entry-hint" autocomplete="off" spellcheck="false">
           </div>
           <div class="entry-dropdown" id="entry-dropdown" hidden></div>
         </div>
-        <p class="entry-hint" id="entry-hint" hidden></p>
+        <p class="entry-hint" id="entry-hint" aria-live="polite" hidden></p>
         <div class="entry-panel" id="entry-panel" hidden>
           <div class="entry-definition" id="entry-definition"></div>
         </div>
