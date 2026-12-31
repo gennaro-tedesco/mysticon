@@ -24,6 +24,36 @@ if (themeBtn) {
   });
 }
 
+// Mobile nav menu (hamburger, visible at <=640px via CSS)
+const navMenuBtn = document.getElementById("nav-menu");
+const navLinks = document.getElementById("nav-links");
+
+function closeNavMenu(returnFocus = false) {
+  if (!navMenuBtn || !navLinks) return;
+  const wasOpen = navLinks.classList.contains("open");
+  navLinks.classList.remove("open");
+  navMenuBtn.setAttribute("aria-expanded", "false");
+  if (returnFocus && wasOpen) navMenuBtn.focus();
+}
+
+if (navMenuBtn && navLinks) {
+  navMenuBtn.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    navMenuBtn.setAttribute("aria-expanded", String(open));
+  });
+  navLinks.addEventListener("click", (e) => {
+    if (e.target.closest("a, button")) closeNavMenu();
+  });
+  document.addEventListener("pointerdown", (e) => {
+    if (!e.target.closest(".nav-links, #nav-menu")) closeNavMenu();
+  });
+  window
+    .matchMedia("(max-width: 640px)")
+    .addEventListener("change", (e) => {
+      if (!e.matches) closeNavMenu();
+    });
+}
+
 // Illustration fade-in once the artwork is available
 document.querySelectorAll(".hero-logo, .collections-art").forEach((el) => {
   const img = el.querySelector("img");
@@ -84,7 +114,11 @@ function closeDrawer() {
   drawer.setAttribute("aria-hidden", "true");
   drawer.classList.remove("open");
   drawerOverlay.classList.remove("visible");
-  _drawerOpener?.focus();
+  // Opener may be hidden inside a closed mobile nav panel; fall back to the hamburger.
+  const opener =
+    _drawerOpener && _drawerOpener.offsetParent ? _drawerOpener : navMenuBtn;
+  opener?.focus();
+  _drawerOpener = null;
 }
 
 document
@@ -94,7 +128,9 @@ document.getElementById("about-btn")?.addEventListener("click", openDrawer);
 document.getElementById("drawer-close")?.addEventListener("click", closeDrawer);
 drawerOverlay?.addEventListener("click", closeDrawer);
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closeDrawer();
+  if (e.key !== "Escape") return;
+  if (drawer.classList.contains("open")) closeDrawer();
+  else closeNavMenu(true);
 });
 
 // Collections page
@@ -261,6 +297,7 @@ if (grid) (async () => {
     backdrop.classList.remove("visible");
     backdrop.setAttribute("aria-hidden", "true");
     _modalOpener?.focus();
+    _modalOpener = null;
   }
 
   document.getElementById("modal-close").addEventListener("click", closeModal);
@@ -268,7 +305,8 @@ if (grid) (async () => {
     if (e.target === backdrop) closeModal();
   });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeModal();
+    if (e.key === "Escape" && backdrop.classList.contains("visible"))
+      closeModal();
   });
 
   const browser = document.getElementById("entry-browser");
