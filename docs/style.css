@@ -357,7 +357,8 @@ body.page-collections {
 /* ── COLLECTIONS PAGE ────────────────────────── */
 
 .theme-toggle,
-.nav-home {
+.nav-home,
+.nav-menu {
   position: absolute;
   top: 50%;
   transform: translateY(-50%);
@@ -384,20 +385,32 @@ body.page-collections {
   left: clamp(16px, 5vw, 56px);
 }
 
+.nav-menu {
+  right: calc(14px + 44px + 10px);
+  display: none;
+}
+
 .theme-toggle:hover,
-.nav-home:hover {
+.nav-home:hover,
+.nav-menu:hover {
   color: var(--accent);
   border-color: var(--accent);
 }
 
 .theme-toggle svg,
-.nav-home svg {
+.nav-home svg,
+.nav-menu svg {
   width: 18px;
   height: 18px;
 }
 
 [data-theme="light"] .icon-dark-mode,
 [data-theme="dark"]  .icon-light-mode { display: none; }
+
+.icon-menu-closed,
+.nav-menu[aria-expanded="true"] .icon-menu-open { display: none; }
+
+.nav-menu[aria-expanded="true"] .icon-menu-closed { display: block; }
 
 .collections-page {
   display: grid;
@@ -1003,6 +1016,7 @@ body.page-collections {
   .nav-btn,
   .theme-toggle,
   .nav-home,
+  .nav-menu,
   .drawer-close,
   .modal-close,
   .modal-download,
@@ -1014,6 +1028,7 @@ body.page-collections {
 
   .theme-toggle,
   .nav-home,
+  .nav-menu,
   .drawer-close,
   .modal-close {
     justify-content: center;
@@ -1042,26 +1057,64 @@ body.page-collections {
     justify-content: center;
   }
 
+  .nav-menu {
+    display: flex;
+    width: 44px;
+    height: 44px;
+  }
+
   .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 0;
+    right: 0;
+    max-height: calc(100vh - var(--nav-h));
+    max-height: calc(100dvh - var(--nav-h));
+    overflow-y: auto;
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
     gap: 0;
+    background: var(--bg-canvas);
+    border-bottom: 1px solid var(--border-hairline);
+  }
+
+  .nav-links.open {
+    display: flex;
   }
 
   .nav-btn {
-    padding: 8px 10px;
-    font-size: 0.68rem;
+    height: 52px;
+    justify-content: flex-start;
+    padding-inline: 22px;
+    font-size: 0.8rem;
     letter-spacing: 0.14em;
+  }
+
+  .nav-btn + .nav-btn {
+    border-top: 1px solid var(--border-hairline);
+  }
+
+  .nav-btn--active::after {
+    left: 0;
+    right: auto;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    height: auto;
   }
 
   .theme-toggle {
     right: 14px;
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
   }
 
   .nav-home {
     left: 14px;
-    width: 38px;
-    height: 38px;
+    width: 44px;
+    height: 44px;
   }
 
   .hero {
@@ -1155,11 +1208,6 @@ body.page-collections {
 }
 
 @media (max-width: 360px) {
-  .nav-btn {
-    padding-inline: 8px;
-    letter-spacing: 0.1em;
-  }
-
   .collections-page {
     padding-inline: 14px;
   }
