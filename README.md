@@ -10,8 +10,8 @@ Mysticon is a collection of ereader dictionary for fantasy series. The following
 
 | Title | Author | Language | Format |
 |-------|--------|----------|--------|
-| [The Warlord Chronicles](/the_warlord_chronicles) | B. Cornwell | en | kindle |
-| [Die Hexer Saga](/hexer) | A. Sapkowski | de | kindle |
+| [The Warlord Chronicles](/the_warlord_chronicles) | B. Cornwell | en | stardict |
+| [Die Hexer Saga](/hexer) | A. Sapkowski | de | stardict |
 | [Agatha Christie characters](/agatha) | A. Christie | en | stardict |
 | [The Malazan book of the Fallen](/malazan) | S. Erikson | en | stardict |
 | [Memory, Sorrow and Thorn](/memory_sorrow_thorn) | T. Williams | en | stardict |

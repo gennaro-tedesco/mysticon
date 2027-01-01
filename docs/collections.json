@@ -4,22 +4,45 @@
       "title": "The Warlord Chronicles",
       "author": "Bernard Cornwell",
       "lang": "EN",
-      "format": "Kindle",
+      "format": "StarDict",
       "files": [
         {
-          "path": "the_warlord_chronicles/warlord_chronicles.mobi",
-          "name": "warlord_chronicles.mobi"
+          "path": "the_warlord_chronicles/dict/warlord_chronicles.dict",
+          "name": "warlord_chronicles.dict"
+        },
+        {
+          "path": "the_warlord_chronicles/dict/warlord_chronicles.idx",
+          "name": "warlord_chronicles.idx"
+        },
+        {
+          "path": "the_warlord_chronicles/dict/warlord_chronicles.ifo",
+          "name": "warlord_chronicles.ifo"
         }
       ],
-      "zipName": null
+      "sources": [
+        "the_warlord_chronicles/characters.stardict",
+        "the_warlord_chronicles/locations.stardict",
+        "the_warlord_chronicles/trivia.stardict"
+      ],
+      "zipName": "warlord_chronicles.zip"
     },
     {
       "title": "Die Hexer Saga",
       "author": "Andrzej Sapkowski",
       "lang": "DE",
-      "format": "Kindle",
-      "files": [{ "path": "hexer/hexer.mobi", "name": "hexer.mobi" }],
-      "zipName": null
+      "format": "StarDict",
+      "files": [
+        { "path": "hexer/dict/Hexer.dict", "name": "Hexer.dict" },
+        { "path": "hexer/dict/Hexer.idx", "name": "Hexer.idx" },
+        { "path": "hexer/dict/Hexer.ifo", "name": "Hexer.ifo" },
+        { "path": "hexer/dict/Hexer.syn", "name": "Hexer.syn" }
+      ],
+      "sources": [
+        "hexer/characters.stardict",
+        "hexer/locations.stardict",
+        "hexer/trivia.stardict"
+      ],
+      "zipName": "hexer.zip"
     },
     {
       "title": "Agatha Christie",
